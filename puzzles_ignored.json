@@ -1,0 +1,2696 @@
+{
+      "portmanteau": "Captain America: The First Avengers: Age of Ultron",
+      "overlap": "avenger",
+      "overlap_type": "prefix",
+      "clue": "",
+      "movie1": {
+        "id": 1771,
+        "title": "Captain America: The First Avenger",
+        "year": 2011,
+        "rating": 7.0,
+        "vote_count": 20269,
+        "rank": 37,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/vSNxAJTlD0r02V9sPYpOjqDZXUK.jpg",
+        "genres": "Action, Adventure, Science Fiction"
+      },
+      "movie2": {
+        "id": 99861,
+        "title": "Avengers: Age of Ultron",
+        "year": 2015,
+        "rating": 7.3,
+        "vote_count": 21754,
+        "rank": 24,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
+        "genres": "Action, Adventure, Science Fiction"
+      },
+      "max_rank": 37,
+      "qualifying_tiers": [
+        100,
+        500,
+        1000,
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Captain America: The First Avengers: Infinity War",
+      "overlap": "avenger",
+      "overlap_type": "prefix",
+      "clue": "",
+      "movie1": {
+        "id": 1771,
+        "title": "Captain America: The First Avenger",
+        "year": 2011,
+        "rating": 7.0,
+        "vote_count": 20269,
+        "rank": 37,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/vSNxAJTlD0r02V9sPYpOjqDZXUK.jpg",
+        "genres": "Action, Adventure, Science Fiction"
+      },
+      "movie2": {
+        "id": 299536,
+        "title": "Avengers: Infinity War",
+        "year": 2018,
+        "rating": 8.3,
+        "vote_count": 27713,
+        "rank": 7,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+        "genres": "Adventure, Action, Science Fiction"
+      },
+      "max_rank": 37,
+      "qualifying_tiers": [
+        100,
+        500,
+        1000,
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Captain America: The First Avengers: Endgame",
+      "overlap": "avenger",
+      "overlap_type": "prefix",
+      "clue": "",
+      "movie1": {
+        "id": 1771,
+        "title": "Captain America: The First Avenger",
+        "year": 2011,
+        "rating": 7.0,
+        "vote_count": 20269,
+        "rank": 37,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/vSNxAJTlD0r02V9sPYpOjqDZXUK.jpg",
+        "genres": "Action, Adventure, Science Fiction"
+      },
+      "movie2": {
+        "id": 299534,
+        "title": "Avengers: Endgame",
+        "year": 2019,
+        "rating": 8.3,
+        "vote_count": 23857,
+        "rank": 16,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/or06FN3Dka5tukK1e9sl16pB3iy.jpg",
+        "genres": "Adventure, Science Fiction, Action"
+      },
+      "max_rank": 37,
+      "qualifying_tiers": [
+        100,
+        500,
+        1000,
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Toxic Avengers: Age of Ultron",
+      "overlap": "avenger",
+      "overlap_type": "prefix",
+      "clue": "",
+      "movie1": {
+        "id": 15239,
+        "title": "The Toxic Avenger",
+        "year": 1984,
+        "rating": 6.3,
+        "vote_count": 465,
+        "rank": 5726,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/6bA8p6O4s9uhmCYqat2obcpPHXr.jpg",
+        "genres": "Comedy, Horror, Science Fiction"
+      },
+      "movie2": {
+        "id": 99861,
+        "title": "Avengers: Age of Ultron",
+        "year": 2015,
+        "rating": 7.3,
+        "vote_count": 21754,
+        "rank": 24,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
+        "genres": "Action, Adventure, Science Fiction"
+      },
+      "max_rank": 5726,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Toxic Avengers: Infinity War",
+      "overlap": "avenger",
+      "overlap_type": "prefix",
+      "clue": "",
+      "movie1": {
+        "id": 15239,
+        "title": "The Toxic Avenger",
+        "year": 1984,
+        "rating": 6.3,
+        "vote_count": 465,
+        "rank": 5726,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/6bA8p6O4s9uhmCYqat2obcpPHXr.jpg",
+        "genres": "Comedy, Horror, Science Fiction"
+      },
+      "movie2": {
+        "id": 299536,
+        "title": "Avengers: Infinity War",
+        "year": 2018,
+        "rating": 8.3,
+        "vote_count": 27713,
+        "rank": 7,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+        "genres": "Adventure, Action, Science Fiction"
+      },
+      "max_rank": 5726,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Toxic Avengers: Endgame",
+      "overlap": "avenger",
+      "overlap_type": "prefix",
+      "clue": "",
+      "movie1": {
+        "id": 15239,
+        "title": "The Toxic Avenger",
+        "year": 1984,
+        "rating": 6.3,
+        "vote_count": 465,
+        "rank": 5726,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/6bA8p6O4s9uhmCYqat2obcpPHXr.jpg",
+        "genres": "Comedy, Horror, Science Fiction"
+      },
+      "movie2": {
+        "id": 299534,
+        "title": "Avengers: Endgame",
+        "year": 2019,
+        "rating": 8.3,
+        "vote_count": 23857,
+        "rank": 16,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/or06FN3Dka5tukK1e9sl16pB3iy.jpg",
+        "genres": "Adventure, Science Fiction, Action"
+      },
+      "max_rank": 5726,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+     {
+      "portmanteau": "The Amazing Spider-Man Homecoming",
+      "overlap": "spiderman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 1930,
+        "title": "The Amazing Spider-Man",
+        "year": 2012,
+        "rating": 6.7,
+        "vote_count": 16352,
+        "rank": 83,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/jIfkQNARYyERqRAq1p1c8xgePp4.jpg",
+        "genres": "Action, Adventure, Fantasy"
+      },
+      "movie2": {
+        "id": 315635,
+        "title": "Spider-Man: Homecoming",
+        "year": 2017,
+        "rating": 7.3,
+        "vote_count": 20507,
+        "rank": 33,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/c24sv2weTHPsmDa7jEMN0m2P3RT.jpg",
+        "genres": "Action, Adventure, Science Fiction, Drama"
+      },
+      "max_rank": 83,
+      "qualifying_tiers": [
+        100,
+        500,
+        1000,
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Amazing Spider-Man No Way Home",
+      "overlap": "spiderman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 1930,
+        "title": "The Amazing Spider-Man",
+        "year": 2012,
+        "rating": 6.7,
+        "vote_count": 16352,
+        "rank": 83,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/jIfkQNARYyERqRAq1p1c8xgePp4.jpg",
+        "genres": "Action, Adventure, Fantasy"
+      },
+      "movie2": {
+        "id": 634649,
+        "title": "Spider-Man: No Way Home",
+        "year": 2021,
+        "rating": 8.0,
+        "vote_count": 18299,
+        "rank": 58,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/5weKu49pzJCt06OPpjvT80efnQj.jpg",
+        "genres": "Action, Adventure, Science Fiction"
+      },
+      "max_rank": 83,
+      "qualifying_tiers": [
+        100,
+        500,
+        1000,
+        10000
+      ]
+    }, {
+      "portmanteau": "The Amazing Spider-Man Homecoming",
+      "overlap": "spiderman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 1930,
+        "title": "The Amazing Spider-Man",
+        "year": 2012,
+        "rating": 6.7,
+        "vote_count": 16352,
+        "rank": 83,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/jIfkQNARYyERqRAq1p1c8xgePp4.jpg",
+        "genres": "Action, Adventure, Fantasy"
+      },
+      "movie2": {
+        "id": 315635,
+        "title": "Spider-Man: Homecoming",
+        "year": 2017,
+        "rating": 7.3,
+        "vote_count": 20507,
+        "rank": 33,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/c24sv2weTHPsmDa7jEMN0m2P3RT.jpg",
+        "genres": "Action, Adventure, Science Fiction, Drama"
+      },
+      "max_rank": 83,
+      "qualifying_tiers": [
+        100,
+        500,
+        1000,
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Amazing Spider-Man No Way Home",
+      "overlap": "spiderman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 1930,
+        "title": "The Amazing Spider-Man",
+        "year": 2012,
+        "rating": 6.7,
+        "vote_count": 16352,
+        "rank": 83,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/jIfkQNARYyERqRAq1p1c8xgePp4.jpg",
+        "genres": "Action, Adventure, Fantasy"
+      },
+      "movie2": {
+        "id": 634649,
+        "title": "Spider-Man: No Way Home",
+        "year": 2021,
+        "rating": 8.0,
+        "vote_count": 18299,
+        "rank": 58,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/5weKu49pzJCt06OPpjvT80efnQj.jpg",
+        "genres": "Action, Adventure, Science Fiction"
+      },
+      "max_rank": 83,
+      "qualifying_tiers": [
+        100,
+        500,
+        1000,
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Amazing Spider-Man Far From Home",
+      "overlap": "spiderman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 1930,
+        "title": "The Amazing Spider-Man",
+        "year": 2012,
+        "rating": 6.7,
+        "vote_count": 16352,
+        "rank": 83,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/jIfkQNARYyERqRAq1p1c8xgePp4.jpg",
+        "genres": "Action, Adventure, Fantasy"
+      },
+      "movie2": {
+        "id": 429617,
+        "title": "Spider-Man: Far From Home",
+        "year": 2019,
+        "rating": 7.4,
+        "vote_count": 14495,
+        "rank": 119,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/4q2NNj4S5dG2RLF9CpXsej7yXl.jpg",
+        "genres": "Action, Adventure, Science Fiction"
+      },
+      "max_rank": 119,
+      "qualifying_tiers": [
+        500,
+        1000,
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Amazing Spider-Man 2",
+      "overlap": "spiderman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 1930,
+        "title": "The Amazing Spider-Man",
+        "year": 2012,
+        "rating": 6.7,
+        "vote_count": 16352,
+        "rank": 83,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/jIfkQNARYyERqRAq1p1c8xgePp4.jpg",
+        "genres": "Action, Adventure, Fantasy"
+      },
+      "movie2": {
+        "id": 558,
+        "title": "Spider-Man 2",
+        "year": 2004,
+        "rating": 7.3,
+        "vote_count": 14096,
+        "rank": 130,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/olxpyq9kJAZ2NU1siLshhhXEPR7.jpg",
+        "genres": "Action, Adventure, Fantasy"
+      },
+      "max_rank": 130,
+      "qualifying_tiers": [
+        500,
+        1000,
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Amazing Spider-Man Into the Spider-Verse",
+      "overlap": "spiderman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 1930,
+        "title": "The Amazing Spider-Man",
+        "year": 2012,
+        "rating": 6.7,
+        "vote_count": 16352,
+        "rank": 83,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/jIfkQNARYyERqRAq1p1c8xgePp4.jpg",
+        "genres": "Action, Adventure, Fantasy"
+      },
+      "movie2": {
+        "id": 324857,
+        "title": "Spider-Man: Into the Spider-Verse",
+        "year": 2018,
+        "rating": 8.4,
+        "vote_count": 14024,
+        "rank": 131,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+        "genres": "Action, Adventure, Animation, Science Fiction"
+      },
+      "max_rank": 131,
+      "qualifying_tiers": [
+        500,
+        1000,
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Amazing Spider-Man 3",
+      "overlap": "spiderman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 1930,
+        "title": "The Amazing Spider-Man",
+        "year": 2012,
+        "rating": 6.7,
+        "vote_count": 16352,
+        "rank": 83,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/jIfkQNARYyERqRAq1p1c8xgePp4.jpg",
+        "genres": "Action, Adventure, Fantasy"
+      },
+      "movie2": {
+        "id": 559,
+        "title": "Spider-Man 3",
+        "year": 2007,
+        "rating": 6.4,
+        "vote_count": 13098,
+        "rank": 152,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/qFmwhVUoUSXjkKRmca5yGDEXBIj.jpg",
+        "genres": "Fantasy, Action, Adventure"
+      },
+      "max_rank": 152,
+      "qualifying_tiers": [
+        500,
+        1000,
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Amazing Spider-Man Across the Spider-Verse",
+      "overlap": "spiderman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 1930,
+        "title": "The Amazing Spider-Man",
+        "year": 2012,
+        "rating": 6.7,
+        "vote_count": 16352,
+        "rank": 83,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/jIfkQNARYyERqRAq1p1c8xgePp4.jpg",
+        "genres": "Action, Adventure, Fantasy"
+      },
+      "movie2": {
+        "id": 569094,
+        "title": "Spider-Man: Across the Spider-Verse",
+        "year": 2023,
+        "rating": 8.4,
+        "vote_count": 4394,
+        "rank": 935,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "max_rank": 935,
+      "qualifying_tiers": [
+        1000,
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Son of Batman Begins",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 272,
+        "title": "Batman Begins",
+        "year": 2005,
+        "rating": 7.7,
+        "vote_count": 19561,
+        "rank": 42,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/4MpN4kIEqUjW8OPtOQJXlTdHiJV.jpg",
+        "genres": "Action, Crime, Drama"
+      },
+      "max_rank": 3667,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Son of Batman Beyond: Return of the Joker",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 16234,
+        "title": "Batman Beyond: Return of the Joker",
+        "year": 2000,
+        "rating": 7.3,
+        "vote_count": 1030,
+        "rank": 3509,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/7RlBs0An83fqAuKfwH5gKMcqgMc.jpg",
+        "genres": "Animation, Family, Action, Science Fiction"
+      },
+      "max_rank": 3667,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Son of Batman The Dark Knight Returns, Part 2",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 142061,
+        "title": "Batman: The Dark Knight Returns, Part 2",
+        "year": 2013,
+        "rating": 7.9,
+        "vote_count": 1344,
+        "rank": 2871,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/arEZYd6uMOFTILne9Ux0A8qctMe.jpg",
+        "genres": "Science Fiction, Action, Animation, Mystery"
+      },
+      "max_rank": 3667,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Son of Batman Assault on Arkham",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 242643,
+        "title": "Batman: Assault on Arkham",
+        "year": 2014,
+        "rating": 7.3,
+        "vote_count": 1024,
+        "rank": 3522,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/b9KxvIAZkl2f57kjObj8Z9z9LhL.jpg",
+        "genres": "Thriller, Animation, Action, Crime"
+      },
+      "max_rank": 3667,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Son of Batman v Superman: Dawn of Justice",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 209112,
+        "title": "Batman v Superman: Dawn of Justice",
+        "year": 2016,
+        "rating": 6.0,
+        "vote_count": 17081,
+        "rank": 76,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/5UsK3grJvtQrtzEgqNlDljJW96w.jpg",
+        "genres": "Action, Adventure, Fantasy"
+      },
+      "max_rank": 3667,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Son of Batman Mask of the Phantasm",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 14919,
+        "title": "Batman: Mask of the Phantasm",
+        "year": 1993,
+        "rating": 7.5,
+        "vote_count": 967,
+        "rank": 3663,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/l4jaQjkgznu2Rz05X18f24UjPNW.jpg",
+        "genres": "Action, Animation, Crime, Mystery"
+      },
+      "max_rank": 3667,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Son of Batman The Killing Joke",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 382322,
+        "title": "Batman: The Killing Joke",
+        "year": 2016,
+        "rating": 6.6,
+        "vote_count": 1677,
+        "rank": 2388,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/lrQ3LeNIN0nmviZ692seNBUl1Pq.jpg",
+        "genres": "Action, Animation, Crime, Drama"
+      },
+      "max_rank": 3667,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Son of Batman Forever",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 414,
+        "title": "Batman Forever",
+        "year": 1995,
+        "rating": 5.4,
+        "vote_count": 4780,
+        "rank": 862,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/mzzNBVwTiiY94xAXDMWJpNPW2US.jpg",
+        "genres": "Action, Crime, Fantasy"
+      },
+      "max_rank": 3667,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Son of Batman Under the Red Hood",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 40662,
+        "title": "Batman: Under the Red Hood",
+        "year": 2010,
+        "rating": 7.8,
+        "vote_count": 1461,
+        "rank": 2674,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/7lmHqHg1rG9b4U8MjuyQjmJ7Qm0.jpg",
+        "genres": "Science Fiction, Crime, Action, Animation, Mystery"
+      },
+      "max_rank": 3667,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+       
+    {
+      "portmanteau": "Son of Batman Returns",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 364,
+        "title": "Batman Returns",
+        "year": 1992,
+        "rating": 6.9,
+        "vote_count": 5985,
+        "rank": 627,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/jKBjeXM7iBBV9UkUcOXx3m7FSHY.jpg",
+        "genres": "Action, Fantasy"
+      },
+      "max_rank": 3667,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Son of Batman The Dark Knight Returns, Part 1",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 123025,
+        "title": "Batman: The Dark Knight Returns, Part 1",
+        "year": 2012,
+        "rating": 7.7,
+        "vote_count": 1457,
+        "rank": 2680,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/kkjTbwV1Xnj8wBL52PjOcXzTbnb.jpg",
+        "genres": "Science Fiction, Action, Animation, Mystery"
+      },
+      "max_rank": 3667,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Son of Batman & Robin",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 415,
+        "title": "Batman & Robin",
+        "year": 1997,
+        "rating": 4.3,
+        "vote_count": 4625,
+        "rank": 895,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/cGRDufDDSrFrv7VI4YnmWnslne0.jpg",
+        "genres": "Action, Science Fiction, Adventure, Comedy"
+      },
+      "max_rank": 3667,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+        {
+      "portmanteau": "Son of Batman Year One",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 69735,
+        "title": "Batman: Year One",
+        "year": 2011,
+        "rating": 7.3,
+        "vote_count": 863,
+        "rank": 3947,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/mLZRhulJcDsxZWTdfx0trtk6y07.jpg",
+        "genres": "Action, Animation, Crime"
+      },
+      "max_rank": 3947,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Son of Batman vs. Robin",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 321528,
+        "title": "Batman vs. Robin",
+        "year": 2015,
+        "rating": 7.2,
+        "vote_count": 840,
+        "rank": 4012,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/aGp9XDXmVM5lCKHWtgBC15S7XLr.jpg",
+        "genres": "Science Fiction, Action, Adventure, Animation"
+      },
+      "max_rank": 4012,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+     {
+      "portmanteau": "Son of Batman Bad Blood",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 366924,
+        "title": "Batman: Bad Blood",
+        "year": 2016,
+        "rating": 7.0,
+        "vote_count": 818,
+        "rank": 4081,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/1UmPJWfaivtNjsScJqcsbsQRGNY.jpg",
+        "genres": "Science Fiction, Action, Animation"
+      },
+      "max_rank": 4081,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+     {
+      "portmanteau": "Son of Batman Hush",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 537056,
+        "title": "Batman: Hush",
+        "year": 2019,
+        "rating": 7.2,
+        "vote_count": 786,
+        "rank": 4192,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/eiVQORVyVuNNZHPAELuWtlXoQsD.jpg",
+        "genres": "Action, Animation, Crime, Mystery"
+      },
+      "max_rank": 4192,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+     {
+      "portmanteau": "Son of Batman Gotham by Gaslight",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 471474,
+        "title": "Batman: Gotham by Gaslight",
+        "year": 2018,
+        "rating": 6.7,
+        "vote_count": 643,
+        "rank": 4701,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/7souLi5zqQCnpZVghaXv0Wowi0y.jpg",
+        "genres": "Thriller, Action, Animation, Science Fiction"
+      },
+      "max_rank": 4701,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+     {
+      "portmanteau": "Son of Batman Gotham Knight",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 13851,
+        "title": "Batman: Gotham Knight",
+        "year": 2008,
+        "rating": 6.7,
+        "vote_count": 605,
+        "rank": 4894,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/3i1o0sHBP0VUpuSVmkdCRKYoDBC.jpg",
+        "genres": "Science Fiction, Animation, Action, Crime, Thriller"
+      },
+      "max_rank": 4894,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+      {
+      "portmanteau": "Son of Batman and Harley Quinn",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 408648,
+        "title": "Batman and Harley Quinn",
+        "year": 2017,
+        "rating": 6.1,
+        "vote_count": 545,
+        "rank": 5216,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/zrqIPpbqCgrs1rS0ltxNicJcuse.jpg",
+        "genres": "Adventure, Action, Animation, Science Fiction, Comedy"
+      },
+      "max_rank": 5216,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+      {
+      "portmanteau": "Son of Batman The Long Halloween, Part One",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 736073,
+        "title": "Batman: The Long Halloween, Part One",
+        "year": 2021,
+        "rating": 7.5,
+        "vote_count": 541,
+        "rank": 5237,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/sR7gppb0YGjwLvE6Vnj6wYv5MnW.jpg",
+        "genres": "Animation, Mystery, Action, Crime"
+      },
+      "max_rank": 5237,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+      {
+      "portmanteau": "Son of Batman The Long Halloween, Part Two",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 736074,
+        "title": "Batman: The Long Halloween, Part Two",
+        "year": 2021,
+        "rating": 7.5,
+        "vote_count": 447,
+        "rank": 5849,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/f46QMSo2wAVY1ywrNc9yZv0rkNy.jpg",
+        "genres": "Animation, Mystery, Action, Crime"
+      },
+      "max_rank": 5849,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+     {
+      "portmanteau": "Son of Batman vs Teenage Mutant Ninja Turtles",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 581997,
+        "title": "Batman vs Teenage Mutant Ninja Turtles",
+        "year": 2019,
+        "rating": 7.2,
+        "vote_count": 421,
+        "rank": 6041,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yP3h0Pu8htyb9450mWJ9Vu1rU.jpg",
+        "genres": "Animation, Action, Family"
+      },
+      "max_rank": 6041,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Son of Batman & Mr. Freeze: SubZero",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 15805,
+        "title": "Batman & Mr. Freeze: SubZero",
+        "year": 1998,
+        "rating": 6.9,
+        "vote_count": 393,
+        "rank": 6285,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/kjjz8mVNrwNUa9uz8IMnqS79rxj.jpg",
+        "genres": "Animation, Action, Crime"
+      },
+      "max_rank": 6285,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+     {
+      "portmanteau": "Son of Batman Death in the Family",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 618353,
+        "title": "Batman: Death in the Family",
+        "year": 2020,
+        "rating": 7.1,
+        "vote_count": 389,
+        "rank": 6318,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/k8Q9ulyRE8fkvZMkAM9LPYMKctb.jpg",
+        "genres": "Animation, Action"
+      },
+      "max_rank": 6318,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+     {
+      "portmanteau": "Son of Batman Mystery of the Batwoman",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 21683,
+        "title": "Batman: Mystery of the Batwoman",
+        "year": 2003,
+        "rating": 6.7,
+        "vote_count": 345,
+        "rank": 6705,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/mlmhpUArJdpRPO211v3lETe3uzg.jpg",
+        "genres": "Adventure, Fantasy, Animation, Action, Science Fiction"
+      },
+      "max_rank": 6705,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+     {
+      "portmanteau": "Son of Batman Soul of the Dragon",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 732450,
+        "title": "Batman: Soul of the Dragon",
+        "year": 2021,
+        "rating": 6.8,
+        "vote_count": 306,
+        "rank": 7163,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/uDhnTtSxU5a8DtZdbbin3aZmkmU.jpg",
+        "genres": "Animation, Action, Adventure, Crime, Fantasy"
+      },
+      "max_rank": 7163,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Son of Batman Return of the Caped Crusaders",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 411736,
+        "title": "Batman: Return of the Caped Crusaders",
+        "year": 2016,
+        "rating": 6.5,
+        "vote_count": 244,
+        "rank": 8082,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/tHVnZuvVPeg6cVufF4hcNtCJsJK.jpg",
+        "genres": "Action, Animation, Adventure, Crime, Science Fiction"
+      },
+      "max_rank": 8082,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+     {
+      "portmanteau": "Son of Batman and Superman: Battle of the Super Sons",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 886396,
+        "title": "Batman and Superman: Battle of the Super Sons",
+        "year": 2022,
+        "rating": 7.7,
+        "vote_count": 238,
+        "rank": 8184,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/mvffaexT5kA3chOnGxwBSlRoshh.jpg",
+        "genres": "Animation, Action, Science Fiction"
+      },
+      "max_rank": 8184,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+      {
+      "portmanteau": "Son of Batman Beyond: The Movie",
+      "overlap": "batman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 251519,
+        "title": "Son of Batman",
+        "year": 2014,
+        "rating": 7.0,
+        "vote_count": 965,
+        "rank": 3667,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/yHx8OLSKc3VtIBB5lIe90c0fHOX.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 64202,
+        "title": "Batman Beyond: The Movie",
+        "year": 1999,
+        "rating": 7.3,
+        "vote_count": 171,
+        "rank": 9710,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/8YgqCWC9Vf9732oa4uUcQRR38GC.jpg",
+        "genres": "Animation, Action, Family, Science Fiction, TV Movie"
+      },
+      "max_rank": 9710,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+
+
+      {
+  "meta": {
+    "source": "puzzles.json",
+    "blocklist": [
+      "spiderman",
+      "spider-man",
+      "avenger",
+      "avengers",
+      "batman",
+      "superman",
+      "thor",
+      "captain",
+      "wolverine",
+      "deadpool",
+      "aquaman",
+      "shazam",
+      "venom",
+      "loki"
+    ],
+    "total_removed": 44
+  },
+  "combos": [
+    {
+      "portmanteau": "The Death and Return of Superman Red Son",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 630656,
+        "title": "The Death and Return of Superman",
+        "year": 2019,
+        "rating": 6.7,
+        "vote_count": 1177,
+        "rank": 3196,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/qdEhhPYsfIeWSNTfzHShHOkDfDD.jpg",
+        "genres": "Science Fiction, Adventure, Animation, Action, Fantasy"
+      },
+      "movie2": {
+        "id": 618355,
+        "title": "Superman: Red Son",
+        "year": 2020,
+        "rating": 7.2,
+        "vote_count": 755,
+        "rank": 4282,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/frSfz7olCSQsp2SmTyu2ciGGQiX.jpg",
+        "genres": "Science Fiction, Animation, Action"
+      },
+      "max_rank": 4282,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Death of Superman III",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 487670,
+        "title": "The Death of Superman",
+        "year": 2018,
+        "rating": 7.5,
+        "vote_count": 684,
+        "rank": 4536,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/lZjRT2rIndV92m3bCzaasdWZHCx.jpg",
+        "genres": "Science Fiction, Animation, Action, Drama"
+      },
+      "movie2": {
+        "id": 9531,
+        "title": "Superman III",
+        "year": 1983,
+        "rating": 5.5,
+        "vote_count": 1545,
+        "rank": 2563,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/c4oR6qgZW2s5foGkQi2Dd86KuAS.jpg",
+        "genres": "Comedy, Science Fiction, Action, Adventure"
+      },
+      "max_rank": 4536,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Death of Superman Returns",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 487670,
+        "title": "The Death of Superman",
+        "year": 2018,
+        "rating": 7.5,
+        "vote_count": 684,
+        "rank": 4536,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/lZjRT2rIndV92m3bCzaasdWZHCx.jpg",
+        "genres": "Science Fiction, Animation, Action, Drama"
+      },
+      "movie2": {
+        "id": 1452,
+        "title": "Superman Returns",
+        "year": 2006,
+        "rating": 5.7,
+        "vote_count": 3859,
+        "rank": 1095,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/385XwTQZDpRX2d3kxtnpiLrjBXw.jpg",
+        "genres": "Science Fiction, Action, Adventure"
+      },
+      "max_rank": 4536,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Death of Superman/Shazam!: The Return of Black Adam",
+      "overlap": "superman",
+      "overlap_type": "prefix",
+      "clue": "",
+      "movie1": {
+        "id": 487670,
+        "title": "The Death of Superman",
+        "year": 2018,
+        "rating": 7.5,
+        "vote_count": 684,
+        "rank": 4536,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/lZjRT2rIndV92m3bCzaasdWZHCx.jpg",
+        "genres": "Science Fiction, Animation, Action, Drama"
+      },
+      "movie2": {
+        "id": 43641,
+        "title": "Superman/Shazam!: The Return of Black Adam",
+        "year": 2010,
+        "rating": 7.1,
+        "vote_count": 1467,
+        "rank": 2664,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/3MgwChvi42N1RnhQE9A4pQVHyUY.jpg",
+        "genres": "Animation, Action"
+      },
+      "max_rank": 4536,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Death of Superman IV: The Quest for Peace",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 487670,
+        "title": "The Death of Superman",
+        "year": 2018,
+        "rating": 7.5,
+        "vote_count": 684,
+        "rank": 4536,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/lZjRT2rIndV92m3bCzaasdWZHCx.jpg",
+        "genres": "Science Fiction, Animation, Action, Drama"
+      },
+      "movie2": {
+        "id": 11411,
+        "title": "Superman IV: The Quest for Peace",
+        "year": 1987,
+        "rating": 4.5,
+        "vote_count": 1122,
+        "rank": 3305,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/vhs3P0JwqzlgfBqhjnCWDEOtDmS.jpg",
+        "genres": "Action, Adventure, Science Fiction"
+      },
+      "max_rank": 4536,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Death of Superman II",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 487670,
+        "title": "The Death of Superman",
+        "year": 2018,
+        "rating": 7.5,
+        "vote_count": 684,
+        "rank": 4536,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/lZjRT2rIndV92m3bCzaasdWZHCx.jpg",
+        "genres": "Science Fiction, Animation, Action, Drama"
+      },
+      "movie2": {
+        "id": 8536,
+        "title": "Superman II",
+        "year": 1980,
+        "rating": 6.7,
+        "vote_count": 2069,
+        "rank": 2003,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/jw0tYFCbzjBN8SIhvRC2kdh7pzh.jpg",
+        "genres": "Science Fiction, Action, Adventure"
+      },
+      "max_rank": 4536,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Death of Superman Red Son",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 487670,
+        "title": "The Death of Superman",
+        "year": 2018,
+        "rating": 7.5,
+        "vote_count": 684,
+        "rank": 4536,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/lZjRT2rIndV92m3bCzaasdWZHCx.jpg",
+        "genres": "Science Fiction, Animation, Action, Drama"
+      },
+      "movie2": {
+        "id": 618355,
+        "title": "Superman: Red Son",
+        "year": 2020,
+        "rating": 7.2,
+        "vote_count": 755,
+        "rank": 4282,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/frSfz7olCSQsp2SmTyu2ciGGQiX.jpg",
+        "genres": "Science Fiction, Animation, Action"
+      },
+      "max_rank": 4536,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Once Upon a Deadpool 2",
+      "overlap": "deadpool",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 567604,
+        "title": "Once Upon a Deadpool",
+        "year": 2018,
+        "rating": 7.1,
+        "vote_count": 646,
+        "rank": 4687,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/5Ka49BWWyKMXr93YMbH5wLN7aAM.jpg",
+        "genres": "Comedy, Action, Adventure"
+      },
+      "movie2": {
+        "id": 383498,
+        "title": "Deadpool 2",
+        "year": 2018,
+        "rating": 7.5,
+        "vote_count": 16324,
+        "rank": 85,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/to0spRl1CMDvyUbOnbb4fTk3VAd.jpg",
+        "genres": "Action, Comedy, Adventure"
+      },
+      "max_rank": 4687,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Death and Return of Superman/Batman: Apocalypse",
+      "overlap": "superman",
+      "overlap_type": "prefix",
+      "clue": "",
+      "movie1": {
+        "id": 630656,
+        "title": "The Death and Return of Superman",
+        "year": 2019,
+        "rating": 6.7,
+        "vote_count": 1177,
+        "rank": 3196,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/qdEhhPYsfIeWSNTfzHShHOkDfDD.jpg",
+        "genres": "Science Fiction, Adventure, Animation, Action, Fantasy"
+      },
+      "movie2": {
+        "id": 45162,
+        "title": "Superman/Batman: Apocalypse",
+        "year": 2010,
+        "rating": 7.2,
+        "vote_count": 630,
+        "rank": 4770,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/d7gHmsA2o5Z1MhcuspMyOSO48KB.jpg",
+        "genres": "Science Fiction, Action, Adventure, Animation, Family"
+      },
+      "max_rank": 4770,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Death of Superman/Batman: Apocalypse",
+      "overlap": "superman",
+      "overlap_type": "prefix",
+      "clue": "",
+      "movie1": {
+        "id": 487670,
+        "title": "The Death of Superman",
+        "year": 2018,
+        "rating": 7.5,
+        "vote_count": 684,
+        "rank": 4536,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/lZjRT2rIndV92m3bCzaasdWZHCx.jpg",
+        "genres": "Science Fiction, Animation, Action, Drama"
+      },
+      "movie2": {
+        "id": 45162,
+        "title": "Superman/Batman: Apocalypse",
+        "year": 2010,
+        "rating": 7.2,
+        "vote_count": 630,
+        "rank": 4770,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/d7gHmsA2o5Z1MhcuspMyOSO48KB.jpg",
+        "genres": "Science Fiction, Action, Adventure, Animation, Family"
+      },
+      "max_rank": 4770,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Death and Return of Superman/Batman: Public Enemies",
+      "overlap": "superman",
+      "overlap_type": "prefix",
+      "clue": "",
+      "movie1": {
+        "id": 630656,
+        "title": "The Death and Return of Superman",
+        "year": 2019,
+        "rating": 6.7,
+        "vote_count": 1177,
+        "rank": 3196,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/qdEhhPYsfIeWSNTfzHShHOkDfDD.jpg",
+        "genres": "Science Fiction, Adventure, Animation, Action, Fantasy"
+      },
+      "movie2": {
+        "id": 22855,
+        "title": "Superman/Batman: Public Enemies",
+        "year": 2009,
+        "rating": 7.0,
+        "vote_count": 586,
+        "rank": 4985,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/izvMc22ywSLFWUXZEIuJJ8dms75.jpg",
+        "genres": "Science Fiction, Animation, Action, Adventure, Family"
+      },
+      "max_rank": 4985,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Death of Superman/Batman: Public Enemies",
+      "overlap": "superman",
+      "overlap_type": "prefix",
+      "clue": "",
+      "movie1": {
+        "id": 487670,
+        "title": "The Death of Superman",
+        "year": 2018,
+        "rating": 7.5,
+        "vote_count": 684,
+        "rank": 4536,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/lZjRT2rIndV92m3bCzaasdWZHCx.jpg",
+        "genres": "Science Fiction, Animation, Action, Drama"
+      },
+      "movie2": {
+        "id": 22855,
+        "title": "Superman/Batman: Public Enemies",
+        "year": 2009,
+        "rating": 7.0,
+        "vote_count": 586,
+        "rank": 4985,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/izvMc22ywSLFWUXZEIuJJ8dms75.jpg",
+        "genres": "Science Fiction, Animation, Action, Adventure, Family"
+      },
+      "max_rank": 4985,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Death and Return of Superman Doomsday",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 630656,
+        "title": "The Death and Return of Superman",
+        "year": 2019,
+        "rating": 6.7,
+        "vote_count": 1177,
+        "rank": 3196,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/qdEhhPYsfIeWSNTfzHShHOkDfDD.jpg",
+        "genres": "Science Fiction, Adventure, Animation, Action, Fantasy"
+      },
+      "movie2": {
+        "id": 13640,
+        "title": "Superman: Doomsday",
+        "year": 2007,
+        "rating": 6.7,
+        "vote_count": 567,
+        "rank": 5084,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/itvuWm7DFWWzWgW0xgiaKzzWszP.jpg",
+        "genres": "Action, Animation, Science Fiction, Family"
+      },
+      "max_rank": 5084,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Death of Superman Doomsday",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 487670,
+        "title": "The Death of Superman",
+        "year": 2018,
+        "rating": 7.5,
+        "vote_count": 684,
+        "rank": 4536,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/lZjRT2rIndV92m3bCzaasdWZHCx.jpg",
+        "genres": "Science Fiction, Animation, Action, Drama"
+      },
+      "movie2": {
+        "id": 13640,
+        "title": "Superman: Doomsday",
+        "year": 2007,
+        "rating": 6.7,
+        "vote_count": 567,
+        "rank": 5084,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/itvuWm7DFWWzWgW0xgiaKzzWszP.jpg",
+        "genres": "Action, Animation, Science Fiction, Family"
+      },
+      "max_rank": 5084,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Team Thor Love and Thunder",
+      "overlap": "thor",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 413279,
+        "title": "Team Thor",
+        "year": 2016,
+        "rating": 7.3,
+        "vote_count": 489,
+        "rank": 5554,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/jVSmX89BvsQV2z3wh2IVYVNVw1a.jpg",
+        "genres": "Comedy, Science Fiction"
+      },
+      "movie2": {
+        "id": 616037,
+        "title": "Thor: Love and Thunder",
+        "year": 2022,
+        "rating": 6.5,
+        "vote_count": 6510,
+        "rank": 547,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/pIkRyD18kl4FhoCNQuWxWu5cBLM.jpg",
+        "genres": "Fantasy, Action, Comedy"
+      },
+      "max_rank": 5554,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Team Thor Ragnarok",
+      "overlap": "thor",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 413279,
+        "title": "Team Thor",
+        "year": 2016,
+        "rating": 7.3,
+        "vote_count": 489,
+        "rank": 5554,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/jVSmX89BvsQV2z3wh2IVYVNVw1a.jpg",
+        "genres": "Comedy, Science Fiction"
+      },
+      "movie2": {
+        "id": 284053,
+        "title": "Thor: Ragnarok",
+        "year": 2017,
+        "rating": 7.6,
+        "vote_count": 19539,
+        "rank": 43,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/rzRwTcFvttcN1ZpX2xv4j3tSdJu.jpg",
+        "genres": "Action, Adventure, Science Fiction"
+      },
+      "max_rank": 5554,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Team Thor The Dark World",
+      "overlap": "thor",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 413279,
+        "title": "Team Thor",
+        "year": 2016,
+        "rating": 7.3,
+        "vote_count": 489,
+        "rank": 5554,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/jVSmX89BvsQV2z3wh2IVYVNVw1a.jpg",
+        "genres": "Comedy, Science Fiction"
+      },
+      "movie2": {
+        "id": 76338,
+        "title": "Thor: The Dark World",
+        "year": 2013,
+        "rating": 6.5,
+        "vote_count": 16359,
+        "rank": 82,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/wp6OxE4poJ4G7c0U2ZIXasTSMR7.jpg",
+        "genres": "Action, Adventure, Fantasy"
+      },
+      "max_rank": 5554,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Team Thoroughbreds",
+      "overlap": "thor",
+      "overlap_type": "prefix",
+      "clue": "",
+      "movie1": {
+        "id": 413279,
+        "title": "Team Thor",
+        "year": 2016,
+        "rating": 7.3,
+        "vote_count": 489,
+        "rank": 5554,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/jVSmX89BvsQV2z3wh2IVYVNVw1a.jpg",
+        "genres": "Comedy, Science Fiction"
+      },
+      "movie2": {
+        "id": 397722,
+        "title": "Thoroughbreds",
+        "year": 2018,
+        "rating": 6.4,
+        "vote_count": 1043,
+        "rank": 3477,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/pIxZzTfITqBpZxbIGsV01DcoHsT.jpg",
+        "genres": "Drama, Thriller"
+      },
+      "max_rank": 5554,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "All Star Superman/Batman: Apocalypse",
+      "overlap": "superman",
+      "overlap_type": "prefix",
+      "clue": "",
+      "movie1": {
+        "id": 56590,
+        "title": "All Star Superman",
+        "year": 2011,
+        "rating": 6.8,
+        "vote_count": 449,
+        "rank": 5837,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/30GAgK0SvrRoopHlEcrchXqD0hf.jpg",
+        "genres": "Science Fiction, Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 45162,
+        "title": "Superman/Batman: Apocalypse",
+        "year": 2010,
+        "rating": 7.2,
+        "vote_count": 630,
+        "rank": 4770,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/d7gHmsA2o5Z1MhcuspMyOSO48KB.jpg",
+        "genres": "Science Fiction, Action, Adventure, Animation, Family"
+      },
+      "max_rank": 5837,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "All Star Superman III",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 56590,
+        "title": "All Star Superman",
+        "year": 2011,
+        "rating": 6.8,
+        "vote_count": 449,
+        "rank": 5837,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/30GAgK0SvrRoopHlEcrchXqD0hf.jpg",
+        "genres": "Science Fiction, Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 9531,
+        "title": "Superman III",
+        "year": 1983,
+        "rating": 5.5,
+        "vote_count": 1545,
+        "rank": 2563,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/c4oR6qgZW2s5foGkQi2Dd86KuAS.jpg",
+        "genres": "Comedy, Science Fiction, Action, Adventure"
+      },
+      "max_rank": 5837,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "All Star Superman Returns",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 56590,
+        "title": "All Star Superman",
+        "year": 2011,
+        "rating": 6.8,
+        "vote_count": 449,
+        "rank": 5837,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/30GAgK0SvrRoopHlEcrchXqD0hf.jpg",
+        "genres": "Science Fiction, Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 1452,
+        "title": "Superman Returns",
+        "year": 2006,
+        "rating": 5.7,
+        "vote_count": 3859,
+        "rank": 1095,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/385XwTQZDpRX2d3kxtnpiLrjBXw.jpg",
+        "genres": "Science Fiction, Action, Adventure"
+      },
+      "max_rank": 5837,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "All Star Superman/Shazam!: The Return of Black Adam",
+      "overlap": "superman",
+      "overlap_type": "prefix",
+      "clue": "",
+      "movie1": {
+        "id": 56590,
+        "title": "All Star Superman",
+        "year": 2011,
+        "rating": 6.8,
+        "vote_count": 449,
+        "rank": 5837,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/30GAgK0SvrRoopHlEcrchXqD0hf.jpg",
+        "genres": "Science Fiction, Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 43641,
+        "title": "Superman/Shazam!: The Return of Black Adam",
+        "year": 2010,
+        "rating": 7.1,
+        "vote_count": 1467,
+        "rank": 2664,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/3MgwChvi42N1RnhQE9A4pQVHyUY.jpg",
+        "genres": "Animation, Action"
+      },
+      "max_rank": 5837,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "All Star Superman IV: The Quest for Peace",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 56590,
+        "title": "All Star Superman",
+        "year": 2011,
+        "rating": 6.8,
+        "vote_count": 449,
+        "rank": 5837,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/30GAgK0SvrRoopHlEcrchXqD0hf.jpg",
+        "genres": "Science Fiction, Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 11411,
+        "title": "Superman IV: The Quest for Peace",
+        "year": 1987,
+        "rating": 4.5,
+        "vote_count": 1122,
+        "rank": 3305,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/vhs3P0JwqzlgfBqhjnCWDEOtDmS.jpg",
+        "genres": "Action, Adventure, Science Fiction"
+      },
+      "max_rank": 5837,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "All Star Superman II",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 56590,
+        "title": "All Star Superman",
+        "year": 2011,
+        "rating": 6.8,
+        "vote_count": 449,
+        "rank": 5837,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/30GAgK0SvrRoopHlEcrchXqD0hf.jpg",
+        "genres": "Science Fiction, Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 8536,
+        "title": "Superman II",
+        "year": 1980,
+        "rating": 6.7,
+        "vote_count": 2069,
+        "rank": 2003,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/jw0tYFCbzjBN8SIhvRC2kdh7pzh.jpg",
+        "genres": "Science Fiction, Action, Adventure"
+      },
+      "max_rank": 5837,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "All Star Superman/Batman: Public Enemies",
+      "overlap": "superman",
+      "overlap_type": "prefix",
+      "clue": "",
+      "movie1": {
+        "id": 56590,
+        "title": "All Star Superman",
+        "year": 2011,
+        "rating": 6.8,
+        "vote_count": 449,
+        "rank": 5837,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/30GAgK0SvrRoopHlEcrchXqD0hf.jpg",
+        "genres": "Science Fiction, Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 22855,
+        "title": "Superman/Batman: Public Enemies",
+        "year": 2009,
+        "rating": 7.0,
+        "vote_count": 586,
+        "rank": 4985,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/izvMc22ywSLFWUXZEIuJJ8dms75.jpg",
+        "genres": "Science Fiction, Animation, Action, Adventure, Family"
+      },
+      "max_rank": 5837,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "All Star Superman Red Son",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 56590,
+        "title": "All Star Superman",
+        "year": 2011,
+        "rating": 6.8,
+        "vote_count": 449,
+        "rank": 5837,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/30GAgK0SvrRoopHlEcrchXqD0hf.jpg",
+        "genres": "Science Fiction, Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 618355,
+        "title": "Superman: Red Son",
+        "year": 2020,
+        "rating": 7.2,
+        "vote_count": 755,
+        "rank": 4282,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/frSfz7olCSQsp2SmTyu2ciGGQiX.jpg",
+        "genres": "Science Fiction, Animation, Action"
+      },
+      "max_rank": 5837,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "All Star Superman Doomsday",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 56590,
+        "title": "All Star Superman",
+        "year": 2011,
+        "rating": 6.8,
+        "vote_count": 449,
+        "rank": 5837,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/30GAgK0SvrRoopHlEcrchXqD0hf.jpg",
+        "genres": "Science Fiction, Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 13640,
+        "title": "Superman: Doomsday",
+        "year": 2007,
+        "rating": 6.7,
+        "vote_count": 567,
+        "rank": 5084,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/itvuWm7DFWWzWgW0xgiaKzzWszP.jpg",
+        "genres": "Action, Animation, Science Fiction, Family"
+      },
+      "max_rank": 5837,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Once Upon a Deadpool No Good Deed",
+      "overlap": "deadpool",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 567604,
+        "title": "Once Upon a Deadpool",
+        "year": 2018,
+        "rating": 7.1,
+        "vote_count": 646,
+        "rank": 4687,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/5Ka49BWWyKMXr93YMbH5wLN7aAM.jpg",
+        "genres": "Comedy, Action, Adventure"
+      },
+      "movie2": {
+        "id": 558144,
+        "title": "Deadpool: No Good Deed",
+        "year": 2017,
+        "rating": 7.1,
+        "vote_count": 448,
+        "rank": 5842,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/7p1v2CMnEd0Hb3eFi0iEA6kDAMU.jpg",
+        "genres": "Action, Comedy, Crime"
+      },
+      "max_rank": 5842,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Death and Return of Superman Man of Tomorrow",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 630656,
+        "title": "The Death and Return of Superman",
+        "year": 2019,
+        "rating": 6.7,
+        "vote_count": 1177,
+        "rank": 3196,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/qdEhhPYsfIeWSNTfzHShHOkDfDD.jpg",
+        "genres": "Science Fiction, Adventure, Animation, Action, Fantasy"
+      },
+      "movie2": {
+        "id": 618354,
+        "title": "Superman: Man of Tomorrow",
+        "year": 2020,
+        "rating": 7.2,
+        "vote_count": 404,
+        "rank": 6185,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/n9GtiJiBETVFayQy7YnVdF9AucU.jpg",
+        "genres": "Animation, Action, Science Fiction"
+      },
+      "max_rank": 6185,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Death of Superman Man of Tomorrow",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 487670,
+        "title": "The Death of Superman",
+        "year": 2018,
+        "rating": 7.5,
+        "vote_count": 684,
+        "rank": 4536,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/lZjRT2rIndV92m3bCzaasdWZHCx.jpg",
+        "genres": "Science Fiction, Animation, Action, Drama"
+      },
+      "movie2": {
+        "id": 618354,
+        "title": "Superman: Man of Tomorrow",
+        "year": 2020,
+        "rating": 7.2,
+        "vote_count": 404,
+        "rank": 6185,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/n9GtiJiBETVFayQy7YnVdF9AucU.jpg",
+        "genres": "Animation, Action, Science Fiction"
+      },
+      "max_rank": 6185,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "All Star Superman Man of Tomorrow",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 56590,
+        "title": "All Star Superman",
+        "year": 2011,
+        "rating": 6.8,
+        "vote_count": 449,
+        "rank": 5837,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/30GAgK0SvrRoopHlEcrchXqD0hf.jpg",
+        "genres": "Science Fiction, Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 618354,
+        "title": "Superman: Man of Tomorrow",
+        "year": 2020,
+        "rating": 7.2,
+        "vote_count": 404,
+        "rank": 6185,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/n9GtiJiBETVFayQy7YnVdF9AucU.jpg",
+        "genres": "Animation, Action, Science Fiction"
+      },
+      "max_rank": 6185,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Death and Return of Superman Unbound",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 630656,
+        "title": "The Death and Return of Superman",
+        "year": 2019,
+        "rating": 6.7,
+        "vote_count": 1177,
+        "rank": 3196,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/qdEhhPYsfIeWSNTfzHShHOkDfDD.jpg",
+        "genres": "Science Fiction, Adventure, Animation, Action, Fantasy"
+      },
+      "movie2": {
+        "id": 166076,
+        "title": "Superman: Unbound",
+        "year": 2013,
+        "rating": 6.6,
+        "vote_count": 361,
+        "rank": 6558,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/nnZKtmVSnueWd4pjk1BekLJxXRL.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "max_rank": 6558,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Death of Superman Unbound",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 487670,
+        "title": "The Death of Superman",
+        "year": 2018,
+        "rating": 7.5,
+        "vote_count": 684,
+        "rank": 4536,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/lZjRT2rIndV92m3bCzaasdWZHCx.jpg",
+        "genres": "Science Fiction, Animation, Action, Drama"
+      },
+      "movie2": {
+        "id": 166076,
+        "title": "Superman: Unbound",
+        "year": 2013,
+        "rating": 6.6,
+        "vote_count": 361,
+        "rank": 6558,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/nnZKtmVSnueWd4pjk1BekLJxXRL.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "max_rank": 6558,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "All Star Superman Unbound",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 56590,
+        "title": "All Star Superman",
+        "year": 2011,
+        "rating": 6.8,
+        "vote_count": 449,
+        "rank": 5837,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/30GAgK0SvrRoopHlEcrchXqD0hf.jpg",
+        "genres": "Science Fiction, Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 166076,
+        "title": "Superman: Unbound",
+        "year": 2013,
+        "rating": 6.6,
+        "vote_count": 361,
+        "rank": 6558,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/nnZKtmVSnueWd4pjk1BekLJxXRL.jpg",
+        "genres": "Animation, Action, Adventure"
+      },
+      "max_rank": 6558,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Death and Return of Superman vs. The Elite",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 630656,
+        "title": "The Death and Return of Superman",
+        "year": 2019,
+        "rating": 6.7,
+        "vote_count": 1177,
+        "rank": 3196,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/qdEhhPYsfIeWSNTfzHShHOkDfDD.jpg",
+        "genres": "Science Fiction, Adventure, Animation, Action, Fantasy"
+      },
+      "movie2": {
+        "id": 103269,
+        "title": "Superman vs. The Elite",
+        "year": 2012,
+        "rating": 6.9,
+        "vote_count": 353,
+        "rank": 6627,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/kozJARWRoGHlOu6UVCdVPD4n8Jm.jpg",
+        "genres": "Science Fiction, Animation, Action"
+      },
+      "max_rank": 6627,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Death of Superman vs. The Elite",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 487670,
+        "title": "The Death of Superman",
+        "year": 2018,
+        "rating": 7.5,
+        "vote_count": 684,
+        "rank": 4536,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/lZjRT2rIndV92m3bCzaasdWZHCx.jpg",
+        "genres": "Science Fiction, Animation, Action, Drama"
+      },
+      "movie2": {
+        "id": 103269,
+        "title": "Superman vs. The Elite",
+        "year": 2012,
+        "rating": 6.9,
+        "vote_count": 353,
+        "rank": 6627,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/kozJARWRoGHlOu6UVCdVPD4n8Jm.jpg",
+        "genres": "Science Fiction, Animation, Action"
+      },
+      "max_rank": 6627,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "All Star Superman vs. The Elite",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 56590,
+        "title": "All Star Superman",
+        "year": 2011,
+        "rating": 6.8,
+        "vote_count": 449,
+        "rank": 5837,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/30GAgK0SvrRoopHlEcrchXqD0hf.jpg",
+        "genres": "Science Fiction, Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 103269,
+        "title": "Superman vs. The Elite",
+        "year": 2012,
+        "rating": 6.9,
+        "vote_count": 353,
+        "rank": 6627,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/kozJARWRoGHlOu6UVCdVPD4n8Jm.jpg",
+        "genres": "Science Fiction, Animation, Action"
+      },
+      "max_rank": 6627,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Death and Return of Superman II: The Richard Donner Cut",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 630656,
+        "title": "The Death and Return of Superman",
+        "year": 2019,
+        "rating": 6.7,
+        "vote_count": 1177,
+        "rank": 3196,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/qdEhhPYsfIeWSNTfzHShHOkDfDD.jpg",
+        "genres": "Science Fiction, Adventure, Animation, Action, Fantasy"
+      },
+      "movie2": {
+        "id": 624479,
+        "title": "Superman II: The Richard Donner Cut",
+        "year": 2006,
+        "rating": 7.4,
+        "vote_count": 260,
+        "rank": 7798,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/3YBiNR15YyEnqN6zlc6GUCEa1Ia.jpg",
+        "genres": "Science Fiction, Action, Adventure"
+      },
+      "max_rank": 7798,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "The Death of Superman II: The Richard Donner Cut",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 487670,
+        "title": "The Death of Superman",
+        "year": 2018,
+        "rating": 7.5,
+        "vote_count": 684,
+        "rank": 4536,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/lZjRT2rIndV92m3bCzaasdWZHCx.jpg",
+        "genres": "Science Fiction, Animation, Action, Drama"
+      },
+      "movie2": {
+        "id": 624479,
+        "title": "Superman II: The Richard Donner Cut",
+        "year": 2006,
+        "rating": 7.4,
+        "vote_count": 260,
+        "rank": 7798,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/3YBiNR15YyEnqN6zlc6GUCEa1Ia.jpg",
+        "genres": "Science Fiction, Action, Adventure"
+      },
+      "max_rank": 7798,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "All Star Superman II: The Richard Donner Cut",
+      "overlap": "superman",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 56590,
+        "title": "All Star Superman",
+        "year": 2011,
+        "rating": 6.8,
+        "vote_count": 449,
+        "rank": 5837,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/30GAgK0SvrRoopHlEcrchXqD0hf.jpg",
+        "genres": "Science Fiction, Animation, Action, Adventure"
+      },
+      "movie2": {
+        "id": 624479,
+        "title": "Superman II: The Richard Donner Cut",
+        "year": 2006,
+        "rating": 7.4,
+        "vote_count": 260,
+        "rank": 7798,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/3YBiNR15YyEnqN6zlc6GUCEa1Ia.jpg",
+        "genres": "Science Fiction, Action, Adventure"
+      },
+      "max_rank": 7798,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Hulk vs. Thor Love and Thunder",
+      "overlap": "thor",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 101907,
+        "title": "Hulk vs. Thor",
+        "year": 2009,
+        "rating": 6.8,
+        "vote_count": 198,
+        "rank": 9032,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/pezTIa0SmmNIhjQWzo63OlBdpLf.jpg",
+        "genres": "Action, Animation, Fantasy, Science Fiction"
+      },
+      "movie2": {
+        "id": 616037,
+        "title": "Thor: Love and Thunder",
+        "year": 2022,
+        "rating": 6.5,
+        "vote_count": 6510,
+        "rank": 547,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/pIkRyD18kl4FhoCNQuWxWu5cBLM.jpg",
+        "genres": "Fantasy, Action, Comedy"
+      },
+      "max_rank": 9032,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Hulk vs. Thor Ragnarok",
+      "overlap": "thor",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 101907,
+        "title": "Hulk vs. Thor",
+        "year": 2009,
+        "rating": 6.8,
+        "vote_count": 198,
+        "rank": 9032,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/pezTIa0SmmNIhjQWzo63OlBdpLf.jpg",
+        "genres": "Action, Animation, Fantasy, Science Fiction"
+      },
+      "movie2": {
+        "id": 284053,
+        "title": "Thor: Ragnarok",
+        "year": 2017,
+        "rating": 7.6,
+        "vote_count": 19539,
+        "rank": 43,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/rzRwTcFvttcN1ZpX2xv4j3tSdJu.jpg",
+        "genres": "Action, Adventure, Science Fiction"
+      },
+      "max_rank": 9032,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Hulk vs. Thor The Dark World",
+      "overlap": "thor",
+      "overlap_type": "exact",
+      "clue": "",
+      "movie1": {
+        "id": 101907,
+        "title": "Hulk vs. Thor",
+        "year": 2009,
+        "rating": 6.8,
+        "vote_count": 198,
+        "rank": 9032,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/pezTIa0SmmNIhjQWzo63OlBdpLf.jpg",
+        "genres": "Action, Animation, Fantasy, Science Fiction"
+      },
+      "movie2": {
+        "id": 76338,
+        "title": "Thor: The Dark World",
+        "year": 2013,
+        "rating": 6.5,
+        "vote_count": 16359,
+        "rank": 82,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/wp6OxE4poJ4G7c0U2ZIXasTSMR7.jpg",
+        "genres": "Action, Adventure, Fantasy"
+      },
+      "max_rank": 9032,
+      "qualifying_tiers": [
+        10000
+      ]
+    },
+    {
+      "portmanteau": "Hulk vs. Thoroughbreds",
+      "overlap": "thor",
+      "overlap_type": "prefix",
+      "clue": "",
+      "movie1": {
+        "id": 101907,
+        "title": "Hulk vs. Thor",
+        "year": 2009,
+        "rating": 6.8,
+        "vote_count": 198,
+        "rank": 9032,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/pezTIa0SmmNIhjQWzo63OlBdpLf.jpg",
+        "genres": "Action, Animation, Fantasy, Science Fiction"
+      },
+      "movie2": {
+        "id": 397722,
+        "title": "Thoroughbreds",
+        "year": 2018,
+        "rating": 6.4,
+        "vote_count": 1043,
+        "rank": 3477,
+        "posterUrl": "https://image.tmdb.org/t/p/w200/pIxZzTfITqBpZxbIGsV01DcoHsT.jpg",
+        "genres": "Drama, Thriller"
+      },
+      "max_rank": 9032,
+      "qualifying_tiers": [
+        10000
+      ]
+    }
+  ]
+}
