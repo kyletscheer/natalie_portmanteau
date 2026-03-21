@@ -1,0 +1,3206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <meta name="description" content="A word game for cinephiles. Two real films. One blended plot. Spot the portmanteau splice.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Natalie Portmanteau">
+<meta property="og:description" content="Two films. One title. Spot the splice.">
+<meta property="og:url" content="https://kyletscheer.github.io/natalie_portmanteau/">
+<meta property="og:type" content="website">
+
+<!-- Twitter card -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Natalie Portmanteau">
+<meta name="twitter:description" content="Two films. One title. Spot the splice.">
+
+<!-- Mobile browser chrome colour -->
+<meta name="theme-color" content="#0a0a0f">
+    <title>Natalie Portmanteau</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Mono:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+      :root {
+        --bg: #0a0a0f;
+        --surface: #12121a;
+        --border: #2a2a3a;
+        --gold: #c9a84c;
+        --gold-dim: #7a6230;
+        --cream: #f0e8d0;
+        --muted: #6b6880;
+        --correct: #4caf7a;
+        --wrong: #c94c4c;
+        --text: #e8e0cc;
+      }
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        background: var(--bg);
+        color: var(--text);
+        font-family: "DM Sans", sans-serif;
+        min-height: 100vh;
+        overflow-x: hidden;
+      }
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+        pointer-events: none;
+        z-index: 1000;
+        opacity: 0.4;
+      }
+      body::after {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background: radial-gradient(
+          ellipse at center,
+          transparent 50%,
+          rgba(0, 0, 0, 0.6) 100%
+        );
+        pointer-events: none;
+        z-index: 999;
+      }
+      a {
+        color: var(--gold);
+        text-decoration: none;
+        transition: color 0.2s;
+      }
+      /* HEADER */
+      header {
+        text-align: center;
+        padding: 2.5rem 1rem 0;
+      }
+      .eyebrow {
+        font-family: "DM Mono", monospace;
+        font-size: 0.65rem;
+        letter-spacing: 0.35em;
+        color: var(--gold);
+        text-transform: uppercase;
+        margin-bottom: 0.75rem;
+      }
+      h1 {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(2.4rem, 6vw, 4.5rem);
+        font-weight: 900;
+        font-style: italic;
+        color: var(--cream);
+        line-height: 1;
+        letter-spacing: -0.02em;
+      }
+      h1 em {
+        color: var(--gold);
+        font-style: normal;
+      }
+      .title-rule {
+        width: 120px;
+        height: 1px;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          var(--gold-dim),
+          transparent
+        );
+        margin: 1rem auto 0.7rem;
+      }
+      .tagline-row {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1.2rem;
+        flex-wrap: wrap;
+      }
+      .tagline {
+        font-family: "Playfair Display", serif;
+        font-style: italic;
+        font-size: clamp(0.85rem, 2vw, 1rem);
+        color: var(--muted);
+      }
+      .how-to-btn {
+        font-family: "DM Mono", monospace;
+        font-size: 0.6rem;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--gold);
+        background: transparent;
+        border: 1px solid var(--gold-dim);
+        border-radius: 2px;
+        padding: 0.3rem 0.75rem;
+        cursor: pointer;
+        transition: all 0.2s;
+      }
+      .how-to-btn:hover {
+        background: rgba(201, 168, 76, 0.08);
+      }
+
+      /* TABS */
+      .tab-nav {
+        display: flex;
+        justify-content: center;
+        max-width: 760px;
+        margin: 1.75rem auto 0;
+        border-bottom: 1px solid var(--border);
+      }
+      .tab-btn {
+        font-family: "DM Mono", monospace;
+        font-size: 0.65rem;
+        letter-spacing: 0.25em;
+        text-transform: uppercase;
+        background: transparent;
+        border: none;
+        border-bottom: 2px solid transparent;
+        color: var(--muted);
+        padding: 0.75rem 2rem;
+        cursor: pointer;
+        transition: all 0.2s;
+        margin-bottom: -1px;
+      }
+      .tab-btn:hover {
+        color: var(--text);
+      }
+      .tab-btn.active {
+        color: var(--gold);
+        border-bottom-color: var(--gold);
+      }
+      .panel {
+        display: none;
+      }
+      .panel.active {
+        display: block;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 0 1.5rem 4rem;
+      }
+
+      /* PUZZLE MODE ROW */
+      .mode-row {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin: 1.5rem 0 0;
+        flex-wrap: wrap;
+      }
+      .mode-btn {
+        font-family: "DM Mono", monospace;
+        font-size: 0.6rem;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        padding: 0.4rem 1rem;
+        background: transparent;
+        border: 1px solid var(--border);
+        color: var(--muted);
+        border-radius: 2px;
+        cursor: pointer;
+        transition: all 0.2s;
+        white-space: nowrap;
+      }
+      .mode-btn:hover {
+        border-color: var(--gold-dim);
+        color: var(--text);
+      }
+      .mode-btn.active {
+        border-color: var(--gold);
+        color: var(--gold);
+        background: rgba(201, 168, 76, 0.07);
+      }
+      .mode-btn.active-today {
+        border-color: var(--correct);
+        color: var(--correct);
+        background: rgba(76, 175, 122, 0.07);
+      }
+      .mode-date {
+        font-family: "DM Mono", monospace;
+        font-size: 0.58rem;
+        color: var(--muted);
+        letter-spacing: 0.1em;
+        margin-left: 0.25rem;
+      }
+      .mode-sep {
+        color: var(--border);
+        font-size: 0.7rem;
+      }
+
+      /* PUZZLE CARD */
+      .puzzle-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        padding: 2.5rem;
+        margin: 1.25rem 0 1.5rem;
+        position: relative;
+        animation: fadeUp 0.5s ease both;
+      }
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(16px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .puzzle-label {
+        font-family: "DM Mono", monospace;
+        font-size: 0.6rem;
+        letter-spacing: 0.3em;
+        color: var(--gold);
+        text-transform: uppercase;
+        margin-bottom: 1.25rem;
+      }
+      .clue-text {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+        font-style: italic;
+        line-height: 1.65;
+        color: var(--cream);
+      }
+      .score-badge {
+        position: absolute;
+        top: 1.25rem;
+        right: 1.5rem;
+        font-family: "DM Mono", monospace;
+        font-size: 0.65rem;
+        color: var(--muted);
+        letter-spacing: 0.1em;
+      }
+      .score-badge span {
+        color: var(--gold);
+      }
+      .today-badge {
+        position: absolute;
+        top: 1.25rem;
+        left: 1.5rem;
+        font-family: "DM Mono", monospace;
+        font-size: 0.52rem;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: var(--correct);
+        background: rgba(76, 175, 122, 0.1);
+        border: 1px solid rgba(76, 175, 122, 0.3);
+        border-radius: 2px;
+        padding: 0.15rem 0.5rem;
+        display: none;
+      }
+      .today-badge.show {
+        display: block;
+      }
+
+      /* ATTEMPTS */
+      .attempts-row {
+        display: flex;
+        gap: 0.4rem;
+        align-items: center;
+        margin-bottom: 1.5rem;
+      }
+      .attempt-dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--border);
+        transition: background 0.3s;
+      }
+      .attempt-dot.wrong {
+        background: var(--wrong);
+      }
+      .attempt-dot.correct {
+        background: var(--correct);
+      }
+      .attempts-label {
+        font-family: "DM Mono", monospace;
+        font-size: 0.58rem;
+        color: var(--muted);
+        letter-spacing: 0.15em;
+        margin-left: 0.5rem;
+      }
+
+      /* DUAL FILM INPUTS */
+      .films-guess-section {
+        margin-bottom: 1.25rem;
+      }
+      .films-guess-section > .section-label {
+        display: block;
+        font-family: "DM Mono", monospace;
+        font-size: 0.6rem;
+        letter-spacing: 0.3em;
+        color: var(--muted);
+        text-transform: uppercase;
+        margin-bottom: 0.75rem;
+      }
+      .film-inputs-row {
+        display: grid;
+        grid-template-columns: 1fr 2rem 1fr;
+        gap: 0.5rem;
+        align-items: start;
+      }
+      .film-input-block {
+        position: relative;
+      }
+      .film-input-block .field-label {
+        display: block;
+        font-family: "DM Mono", monospace;
+        font-size: 0.55rem;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--gold-dim);
+        margin-bottom: 0.4rem;
+      }
+      .film-input-wrap {
+        position: relative;
+      }
+      .film-input {
+        width: 100%;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 3px;
+        padding: 0.75rem 0.9rem;
+        color: var(--cream);
+        font-family: "Playfair Display", serif;
+        font-size: 0.95rem;
+        outline: none;
+        transition: border-color 0.2s;
+      }
+      .film-input:focus {
+        border-color: var(--gold-dim);
+      }
+      .film-input.shake {
+        animation: shake 0.4s ease;
+        border-color: var(--wrong);
+      }
+      .film-input.correct-set {
+        border-color: var(--correct);
+      }
+      .film-input:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+      }
+      @keyframes shake {
+        0%,
+        100% {
+          transform: translateX(0);
+        }
+        20% {
+          transform: translateX(-6px);
+        }
+        40% {
+          transform: translateX(6px);
+        }
+        60% {
+          transform: translateX(-4px);
+        }
+        80% {
+          transform: translateX(4px);
+        }
+      }
+      .film-splice {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-top: 1.55rem;
+      }
+      .film-splice-plus {
+        font-family: "Playfair Display", serif;
+        font-size: 1.3rem;
+        color: var(--border);
+        font-style: italic;
+        transition:
+          color 0.3s,
+          transform 0.3s;
+      }
+      .film-splice-plus.active {
+        color: var(--gold-dim);
+        transform: scale(1.2);
+      }
+
+      /* Autocomplete */
+      .ac-list {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #1a1a26;
+        border: 1px solid var(--border);
+        border-top: none;
+        border-radius: 0 0 3px 3px;
+        max-height: 200px;
+        overflow-y: auto;
+        z-index: 100;
+        display: none;
+      }
+      .ac-list.open {
+        display: block;
+      }
+      .ac-list::-webkit-scrollbar {
+        width: 4px;
+      }
+      .ac-list::-webkit-scrollbar-thumb {
+        background: var(--border);
+      }
+      .ac-item {
+        padding: 0.55rem 0.9rem;
+        font-family: "Playfair Display", serif;
+        font-size: 0.85rem;
+        color: var(--text);
+        cursor: pointer;
+        transition: background 0.15s;
+        border-bottom: 1px solid #1e1e2c;
+      }
+      .ac-item:last-child {
+        border-bottom: none;
+      }
+      .ac-item:hover,
+      .ac-item.active {
+        background: #22223a;
+        color: var(--cream);
+      }
+      .ac-item mark {
+        background: none;
+        color: var(--gold);
+        font-weight: 700;
+      }
+
+      /* COMBINING ANIMATION */
+      .combine-area {
+        margin-bottom: 1.5rem;
+      }
+      .combine-cards {
+        display: grid;
+        grid-template-columns: 1fr 2rem 1fr;
+        gap: 0.5rem;
+        align-items: stretch;
+        margin-bottom: 0.65rem;
+      }
+      .film-reveal-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 3px;
+        padding: 0.85rem 1rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.25rem;
+        transition: border-color 0.5s;
+      }
+      .film-reveal-card.card-a {
+        animation: slideFromLeft 0.35s ease both;
+      }
+      .film-reveal-card.card-b {
+        animation: slideFromRight 0.35s 0.1s ease both;
+      }
+      .film-reveal-card.merging {
+        border-color: var(--gold-dim);
+      }
+      @keyframes slideFromLeft {
+        from {
+          opacity: 0;
+          transform: translateX(-16px);
+        }
+        to {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+      @keyframes slideFromRight {
+        from {
+          opacity: 0;
+          transform: translateX(16px);
+        }
+        to {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+      .combine-splice-col {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        animation: spliceAppear 0.25s 0.3s ease both;
+        opacity: 0;
+      }
+      @keyframes spliceAppear {
+        from {
+          opacity: 0;
+          transform: scale(0.4);
+        }
+        to {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+      .combine-splice-sym {
+        font-family: "Playfair Display", serif;
+        font-size: 1.1rem;
+        color: var(--gold-dim);
+        font-style: italic;
+      }
+      .film-reveal-label {
+        font-family: "DM Mono", monospace;
+        font-size: 0.5rem;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--gold-dim);
+      }
+      .film-reveal-title {
+        font-family: "Playfair Display", serif;
+        font-size: 0.95rem;
+        font-style: italic;
+        color: var(--cream);
+        line-height: 1.3;
+      }
+      .film-reveal-year {
+        font-family: "DM Mono", monospace;
+        font-size: 0.55rem;
+        color: var(--muted);
+      }
+      .portmanteau-reveal {
+        background: rgba(201, 168, 76, 0.06);
+        border: 1px solid var(--gold-dim);
+        border-radius: 3px;
+        padding: 1.1rem 1.4rem;
+        animation: portmanteauPop 0.5s 0.55s
+          cubic-bezier(0.175, 0.885, 0.32, 1.275) both;
+        opacity: 0;
+      }
+      @keyframes portmanteauPop {
+        0% {
+          opacity: 0;
+          transform: scale(0.93) translateY(6px);
+        }
+        100% {
+          opacity: 1;
+          transform: scale(1) translateY(0);
+        }
+      }
+      .combine-area.wrong-reveal .film-reveal-card {
+        border-color: rgba(201, 76, 76, 0.35);
+      }
+      .combine-area.wrong-reveal .combine-splice-sym {
+        color: var(--wrong);
+      }
+      .combine-area.wrong-reveal .portmanteau-reveal {
+        background: rgba(201, 76, 76, 0.05);
+        border-color: rgba(201, 76, 76, 0.4);
+      }
+      .portmanteau-reveal-label {
+        font-family: "DM Mono", monospace;
+        font-size: 0.55rem;
+        letter-spacing: 0.25em;
+        text-transform: uppercase;
+        color: var(--gold-dim);
+        margin-bottom: 0.4rem;
+      }
+      .portmanteau-reveal-title {
+        font-family: "Playfair Display", serif;
+        font-size: 1.5rem;
+        font-style: italic;
+        color: var(--cream);
+        line-height: 1.2;
+      }
+      .portmanteau-reveal-title .ov {
+        color: var(--gold);
+        font-style: normal;
+        font-weight: 700;
+        position: relative;
+        display: inline-block;
+      }
+      .portmanteau-reveal-title .ov::after {
+        content: "";
+        position: absolute;
+        bottom: -3px;
+        left: 0;
+        right: 0;
+        height: 2px;
+        background: var(--gold);
+        border-radius: 1px;
+        transform: scaleX(0);
+        transform-origin: left;
+        animation: ulGrow 0.4s 0.9s ease forwards;
+      }
+      @keyframes ulGrow {
+        to {
+          transform: scaleX(1);
+        }
+      }
+
+      /* BUTTONS */
+      .btn-row {
+        display: flex;
+        gap: 0.75rem;
+        flex-wrap: wrap;
+        margin-bottom: 1.5rem;
+      }
+      .btn {
+        font-family: "DM Mono", monospace;
+        font-size: 0.7rem;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        padding: 0.65rem 1.4rem;
+        border-radius: 2px;
+        border: none;
+        cursor: pointer;
+        transition: all 0.2s;
+      }
+      .btn-primary {
+        background: var(--gold);
+        color: #0a0a0f;
+        font-weight: 500;
+      }
+      .btn-primary:hover {
+        background: #d4b35a;
+      }
+      .btn-primary:disabled {
+        opacity: 0.4;
+        cursor: not-allowed;
+      }
+      .btn-ghost {
+        background: transparent;
+        color: var(--muted);
+        border: 1px solid var(--border);
+      }
+      .btn-ghost:hover {
+        border-color: var(--gold-dim);
+        color: var(--text);
+      }
+      .btn-next {
+        background: transparent;
+        color: var(--gold);
+        border: 1px solid var(--gold-dim);
+        margin-left: auto;
+      }
+      .btn-next:hover {
+        background: rgba(201, 168, 76, 0.08);
+      }
+      .btn-share {
+        background: transparent;
+        color: var(--correct);
+        border: 1px solid rgba(76, 175, 122, 0.4);
+        display: none;
+      }
+      .btn-share:hover {
+        background: rgba(76, 175, 122, 0.08);
+      }
+      .btn-share.show {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+      }
+
+      /* FEEDBACK */
+      #feedback {
+        min-height: 1.6rem;
+        font-family: "DM Mono", monospace;
+        font-size: 0.72rem;
+        letter-spacing: 0.1em;
+        margin-bottom: 1.25rem;
+      }
+      #feedback.correct {
+        color: var(--correct);
+      }
+      #feedback.wrong {
+        color: var(--wrong);
+      }
+      #feedback.hint-msg {
+        color: var(--gold);
+      }
+
+      /* HINTS */
+      .hints-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 0.75rem;
+      }
+      .hints-label {
+        font-family: "DM Mono", monospace;
+        font-size: 0.6rem;
+        letter-spacing: 0.3em;
+        color: var(--muted);
+        text-transform: uppercase;
+      }
+      .hints-counter {
+        font-family: "DM Mono", monospace;
+        font-size: 0.6rem;
+        color: var(--muted);
+        letter-spacing: 0.1em;
+      }
+      .hints-counter .hr {
+        color: var(--gold);
+      }
+      .hint-slots {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        margin-bottom: 1.5rem;
+      }
+      .hint-slot {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        padding: 0.65rem 1rem;
+        border: 1px solid var(--border);
+        border-radius: 3px;
+        background: var(--surface);
+        min-height: 3.2rem;
+        transition:
+          border-color 0.3s,
+          background 0.3s;
+      }
+      .hint-slot.locked {
+        opacity: 0.38;
+      }
+      .hint-slot-lock-text {
+        font-family: "DM Mono", monospace;
+        font-size: 0.58rem;
+        color: var(--muted);
+        letter-spacing: 0.08em;
+        flex: 1;
+      }
+      .hint-slot.unlocked-empty {
+        border-color: rgba(201, 168, 76, 0.25);
+      }
+      .hint-choices {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.35rem;
+        flex: 1;
+      }
+      .hint-choice-btn {
+        font-family: "DM Mono", monospace;
+        font-size: 0.57rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        padding: 0.25rem 0.65rem;
+        background: transparent;
+        border: 1px solid var(--border);
+        color: var(--muted);
+        border-radius: 2px;
+        cursor: pointer;
+        transition: all 0.15s;
+        white-space: nowrap;
+      }
+      .hint-choice-btn:hover {
+        border-color: var(--gold-dim);
+        color: var(--gold);
+      }
+      .hint-slot.revealed {
+        border-color: var(--gold-dim);
+        background: rgba(201, 168, 76, 0.05);
+      }
+      .hint-slot-icon {
+        font-size: 0.85rem;
+        flex-shrink: 0;
+        width: 1.25rem;
+        text-align: center;
+      }
+      .hint-slot-content {
+        flex: 1;
+        min-width: 0;
+      }
+      .hint-slot-type {
+        font-family: "DM Mono", monospace;
+        font-size: 0.5rem;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--gold-dim);
+        margin-bottom: 0.2rem;
+      }
+      .hint-slot-value {
+        font-family: "Playfair Display", serif;
+        font-size: 0.95rem;
+        color: var(--cream);
+      }
+      .hint-poster-row {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.75rem;
+      }
+      .hint-poster-img {
+        width: 48px;
+        height: 72px;
+        object-fit: cover;
+        border: 1px solid var(--border);
+        border-radius: 2px;
+        flex-shrink: 0;
+        filter: blur(14px) brightness(0.6) saturate(1.3);
+        transition: filter 1.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      }
+      .hint-poster-img.partial {
+        filter: blur(2.5px) brightness(0.82) saturate(1.15);
+      }
+      .hint-poster-img.full {
+        filter: blur(0) brightness(1) saturate(1);
+      }
+      .hint-poster-meta {
+        font-family: "DM Mono", monospace;
+        font-size: 0.57rem;
+        color: var(--muted);
+        letter-spacing: 0.08em;
+        line-height: 1.6;
+      }
+      .hint-poster-meta .film-name-reveal {
+        color: var(--cream);
+        display: none;
+      }
+      .hint-poster-meta .film-name-reveal.show {
+        display: block;
+      }
+
+      /* RULE */
+      .rule {
+        border: none;
+        border-top: 1px solid var(--border);
+        margin: 1.5rem 0;
+      }
+
+      /* STATS */
+      .stats-bar {
+        display: flex;
+        gap: 2rem;
+        justify-content: center;
+        padding: 1rem 0;
+        border-top: 1px solid var(--border);
+        margin-top: 2rem;
+      }
+      .stat {
+        text-align: center;
+      }
+      .stat-value {
+        font-family: "Playfair Display", serif;
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: var(--gold);
+        display: block;
+      }
+      .stat-label {
+        font-family: "DM Mono", monospace;
+        font-size: 0.58rem;
+        color: var(--muted);
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+      }
+
+      /* COMBOS */
+      .combos-header {
+        padding: 2rem 0 1.25rem;
+        border-bottom: 1px solid var(--border);
+      }
+      .combos-header h2 {
+        font-family: "Playfair Display", serif;
+        font-size: 1.5rem;
+        font-style: italic;
+        color: var(--cream);
+        margin-bottom: 0.4rem;
+      }
+      .combos-header p {
+        font-family: "DM Mono", monospace;
+        font-size: 0.63rem;
+        color: var(--muted);
+        letter-spacing: 0.12em;
+      }
+      .tier-row {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        padding: 1.1rem 0;
+        border-bottom: 1px solid var(--border);
+        flex-wrap: wrap;
+      }
+      .tier-label {
+        font-family: "DM Mono", monospace;
+        font-size: 0.58rem;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--muted);
+        white-space: nowrap;
+      }
+      .tier-btns {
+        display: flex;
+        gap: 0.4rem;
+        flex-wrap: wrap;
+      }
+      .tier-btn {
+        font-family: "DM Mono", monospace;
+        font-size: 0.6rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        padding: 0.35rem 0.85rem;
+        background: transparent;
+        border: 1px solid var(--border);
+        color: var(--muted);
+        border-radius: 2px;
+        cursor: pointer;
+        transition: all 0.2s;
+        white-space: nowrap;
+      }
+      .tier-btn:hover {
+        border-color: var(--gold-dim);
+        color: var(--text);
+      }
+      .tier-btn.active {
+        border-color: var(--gold);
+        color: var(--gold);
+        background: rgba(201, 168, 76, 0.06);
+      }
+      .tier-btn .tier-count {
+        font-size: 0.5rem;
+        opacity: 0.7;
+        margin-left: 0.3rem;
+      }
+      .combos-filter-row {
+        display: flex;
+        gap: 0.5rem;
+        align-items: center;
+        padding: 1rem 0;
+        border-bottom: 1px solid var(--border);
+        flex-wrap: wrap;
+      }
+      .combos-search-wrap {
+        position: relative;
+        flex: 1;
+        min-width: 160px;
+      }
+      .combos-search-wrap .search-icon {
+        position: absolute;
+        left: 0.7rem;
+        top: 50%;
+        transform: translateY(-50%);
+        color: var(--muted);
+        font-size: 0.85rem;
+        pointer-events: none;
+      }
+      #combos-search {
+        width: 100%;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 2px;
+        padding: 0.45rem 0.75rem 0.45rem 2rem;
+        color: var(--cream);
+        font-family: "DM Mono", monospace;
+        font-size: 0.7rem;
+        outline: none;
+        letter-spacing: 0.05em;
+        transition: border-color 0.2s;
+      }
+      #combos-search::placeholder {
+        color: var(--muted);
+      }
+      #combos-search:focus {
+        border-color: var(--gold-dim);
+      }
+      .filter-btn {
+        font-family: "DM Mono", monospace;
+        font-size: 0.6rem;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        padding: 0.35rem 0.8rem;
+        background: transparent;
+        border: 1px solid var(--border);
+        color: var(--muted);
+        border-radius: 2px;
+        cursor: pointer;
+        transition: all 0.2s;
+        white-space: nowrap;
+      }
+      .filter-btn:hover {
+        border-color: var(--gold-dim);
+        color: var(--text);
+      }
+      .filter-btn.active {
+        border-color: var(--gold);
+        color: var(--gold);
+        background: rgba(201, 168, 76, 0.06);
+      }
+      .combos-count {
+        font-family: "DM Mono", monospace;
+        font-size: 0.6rem;
+        color: var(--muted);
+        letter-spacing: 0.12em;
+        margin-left: auto;
+        white-space: nowrap;
+      }
+      .combos-list {
+        padding: 0.25rem 0;
+      }
+      .combo-row {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-items: center;
+        gap: 1rem;
+        padding: 1.1rem 0;
+        border-bottom: 1px solid var(--border);
+        animation: fadeUp 0.3s ease both;
+      }
+      .combo-row:last-child {
+        border-bottom: none;
+      }
+      .combo-portmanteau {
+        font-family: "Playfair Display", serif;
+        font-size: 1.05rem;
+        font-style: italic;
+        color: var(--cream);
+        margin-bottom: 0.3rem;
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        flex-wrap: wrap;
+      }
+      .combo-films {
+        font-family: "DM Mono", monospace;
+        font-size: 0.62rem;
+        color: var(--muted);
+        letter-spacing: 0.08em;
+      }
+      .combo-films .film-a,
+      .combo-films .film-b {
+        color: var(--text);
+      }
+      .combo-overlap-badge {
+        font-family: "DM Mono", monospace;
+        font-size: 0.52rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--gold-dim);
+        border: 1px solid rgba(122, 98, 48, 0.5);
+        border-radius: 2px;
+        padding: 0.1rem 0.4rem;
+        font-style: normal;
+      }
+      .combo-status {
+        font-family: "DM Mono", monospace;
+        font-size: 0.58rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        white-space: nowrap;
+        padding: 0.25rem 0.65rem;
+        border-radius: 2px;
+      }
+      .combo-status.solved {
+        color: var(--correct);
+        border: 1px solid rgba(76, 175, 122, 0.35);
+        background: rgba(76, 175, 122, 0.07);
+      }
+      .combo-status.failed {
+        color: var(--wrong);
+        border: 1px solid rgba(201, 76, 76, 0.35);
+        background: rgba(201, 76, 76, 0.07);
+      }
+      .combo-status.unseen {
+        color: var(--muted);
+        border: 1px solid var(--border);
+      }
+      .combo-status.playable {
+        color: var(--gold);
+        border: 1px solid var(--gold-dim);
+        background: rgba(201, 168, 76, 0.07);
+      }
+      .combo-row-playable {
+        background: rgba(201, 168, 76, 0.03);
+      }
+      .combo-row-playable:hover {
+        background: rgba(201, 168, 76, 0.07) !important;
+      }
+      .combos-loading,
+      .combos-empty {
+        padding: 2.5rem 0;
+        font-family: "DM Mono", monospace;
+        font-size: 0.7rem;
+        color: var(--muted);
+        letter-spacing: 0.15em;
+        text-align: center;
+      }
+      .combos-error {
+        padding: 1.5rem;
+        background: rgba(201, 76, 76, 0.06);
+        border: 1px solid rgba(201, 76, 76, 0.3);
+        border-radius: 3px;
+        font-family: "DM Mono", monospace;
+        font-size: 0.68rem;
+        color: var(--wrong);
+        letter-spacing: 0.1em;
+        line-height: 1.7;
+      }
+
+      /* COMBOS PROGRESS STRIP */
+      .combos-progress {
+        padding: 0.9rem 0;
+        border-bottom: 1px solid var(--border);
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+      .combos-progress-text {
+        font-family: "DM Mono", monospace;
+        font-size: 0.6rem;
+        color: var(--muted);
+        letter-spacing: 0.1em;
+        white-space: nowrap;
+      }
+      .combos-progress-text strong {
+        color: var(--gold);
+      }
+      .combos-progress-bar-wrap {
+        flex: 1;
+        min-width: 80px;
+        height: 3px;
+        background: var(--border);
+        border-radius: 2px;
+        overflow: hidden;
+      }
+      .combos-progress-bar {
+        height: 100%;
+        background: linear-gradient(90deg, var(--gold-dim), var(--gold));
+        border-radius: 2px;
+        transition: width 0.4s ease;
+      }
+
+      /* COMBOS SECOND FILTER ROW */
+      .combos-filter-row2 {
+        display: flex;
+        gap: 0.5rem;
+        align-items: center;
+        padding: 0.75rem 0;
+        border-bottom: 1px solid var(--border);
+        flex-wrap: wrap;
+      }
+      .overlap-label {
+        font-family: "DM Mono", monospace;
+        font-size: 0.56rem;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--muted);
+        white-space: nowrap;
+        margin-right: 0.1rem;
+      }
+      .overlap-btn {
+        font-family: "DM Mono", monospace;
+        font-size: 0.58rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        padding: 0.28rem 0.7rem;
+        background: transparent;
+        border: 1px solid var(--border);
+        color: var(--muted);
+        border-radius: 2px;
+        cursor: pointer;
+        transition: all 0.15s;
+        white-space: nowrap;
+      }
+      .overlap-btn:hover {
+        border-color: var(--gold-dim);
+        color: var(--text);
+      }
+      .overlap-btn.active {
+        border-color: var(--gold);
+        color: var(--gold);
+        background: rgba(201, 168, 76, 0.06);
+      }
+      .sort-label {
+        font-family: "DM Mono", monospace;
+        font-size: 0.56rem;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--muted);
+        white-space: nowrap;
+        margin-left: 0.5rem;
+        margin-right: 0.1rem;
+      }
+      .sort-btn {
+        font-family: "DM Mono", monospace;
+        font-size: 0.58rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        padding: 0.28rem 0.7rem;
+        background: transparent;
+        border: 1px solid var(--border);
+        color: var(--muted);
+        border-radius: 2px;
+        cursor: pointer;
+        transition: all 0.15s;
+        white-space: nowrap;
+      }
+      .sort-btn:hover {
+        border-color: var(--gold-dim);
+        color: var(--text);
+      }
+      .sort-btn.active {
+        border-color: var(--gold-dim);
+        color: var(--text);
+        background: rgba(255, 255, 255, 0.04);
+      }
+      .combos-surprise-btn {
+        font-family: "DM Mono", monospace;
+        font-size: 0.58rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        padding: 0.28rem 0.9rem;
+        background: transparent;
+        border: 1px solid rgba(136, 136, 204, 0.5);
+        color: #8888cc;
+        border-radius: 2px;
+        cursor: pointer;
+        transition: all 0.2s;
+        white-space: nowrap;
+        margin-left: auto;
+      }
+      .combos-surprise-btn:hover {
+        background: rgba(136, 136, 204, 0.1);
+        border-color: #8888cc;
+      }
+
+      /* Franchise filter buttons — reuse overlap-btn style with dim red accent */
+      .franchise-btn {
+        font-family: "DM Mono", monospace;
+        font-size: 0.58rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        padding: 0.28rem 0.7rem;
+        background: transparent;
+        border: 1px solid var(--border);
+        color: var(--muted);
+        border-radius: 2px;
+        cursor: pointer;
+        transition: all 0.15s;
+        white-space: nowrap;
+      }
+      .franchise-btn:hover {
+        border-color: var(--gold-dim);
+        color: var(--text);
+      }
+      .franchise-btn.active {
+        border-color: var(--gold);
+        color: var(--gold);
+        background: rgba(201, 168, 76, 0.06);
+      }
+      /* Franchise indicator on combo rows */
+      .franchise-pill {
+        font-family: "DM Mono", monospace;
+        font-size: 0.46rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--muted);
+        border: 1px solid var(--border);
+        border-radius: 2px;
+        padding: 0.06rem 0.32rem;
+        opacity: 0.7;
+        margin-left: 0.1rem;
+        flex-shrink: 0;
+      }
+
+      /* PLAY-THIS BUTTON on combo rows */
+      .combo-row-actions {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 0.35rem;
+        flex-shrink: 0;
+      }
+      .combo-play-btn {
+        font-family: "DM Mono", monospace;
+        font-size: 0.52rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        padding: 0.2rem 0.55rem;
+        background: transparent;
+        border: 1px solid var(--gold-dim);
+        color: var(--gold-dim);
+        border-radius: 2px;
+        cursor: pointer;
+        transition: all 0.15s;
+        white-space: nowrap;
+      }
+      .combo-play-btn:hover {
+        border-color: var(--gold);
+        color: var(--gold);
+        background: rgba(201, 168, 76, 0.08);
+      }
+
+      /* BACK TO TOP */
+      #back-to-top {
+        position: fixed;
+        bottom: 2rem;
+        right: 2rem;
+        width: 2.5rem;
+        height: 2.5rem;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 3px;
+        color: var(--muted);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        font-size: 0.9rem;
+        opacity: 0;
+        pointer-events: none;
+        transition:
+          opacity 0.25s,
+          border-color 0.2s,
+          color 0.2s;
+        z-index: 500;
+      }
+      #back-to-top.visible {
+        opacity: 1;
+        pointer-events: all;
+      }
+      #back-to-top:hover {
+        border-color: var(--gold-dim);
+        color: var(--gold);
+      }
+
+      /* SHARE TOAST */
+      #share-toast {
+        position: fixed;
+        bottom: 2rem;
+        left: 50%;
+        transform: translateX(-50%) translateY(8px);
+        background: #1e2030;
+        border: 1px solid var(--correct);
+        border-radius: 3px;
+        font-family: "DM Mono", monospace;
+        font-size: 0.65rem;
+        color: var(--correct);
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        padding: 0.55rem 1.25rem;
+        opacity: 0;
+        pointer-events: none;
+        transition:
+          opacity 0.2s,
+          transform 0.2s;
+        z-index: 600;
+        white-space: nowrap;
+      }
+      #share-toast.show {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+      }
+
+      /* MODAL */
+      .modal-backdrop {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.78);
+        backdrop-filter: blur(4px);
+        z-index: 2000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1.5rem;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.25s ease;
+      }
+      .modal-backdrop.open {
+        opacity: 1;
+        pointer-events: all;
+      }
+      .modal {
+        background: #14141e;
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        max-width: 540px;
+        width: 100%;
+        padding: 2.5rem;
+        position: relative;
+        transform: translateY(20px);
+        transition: transform 0.25s ease;
+        max-height: 90vh;
+        overflow-y: auto;
+      }
+      .modal-backdrop.open .modal {
+        transform: translateY(0);
+      }
+      .modal::-webkit-scrollbar {
+        width: 4px;
+      }
+      .modal::-webkit-scrollbar-thumb {
+        background: var(--border);
+      }
+      .modal-close {
+        position: absolute;
+        top: 1.25rem;
+        right: 1.5rem;
+        background: transparent;
+        border: none;
+        color: var(--muted);
+        font-size: 1.25rem;
+        cursor: pointer;
+        transition: color 0.2s;
+      }
+      .modal-close:hover {
+        color: var(--cream);
+      }
+      .modal-eyebrow {
+        font-family: "DM Mono", monospace;
+        font-size: 0.6rem;
+        letter-spacing: 0.3em;
+        color: var(--gold);
+        text-transform: uppercase;
+        margin-bottom: 0.75rem;
+      }
+      .modal h2 {
+        font-family: "Playfair Display", serif;
+        font-size: 1.75rem;
+        font-style: italic;
+        color: var(--cream);
+        line-height: 1.15;
+        margin-bottom: 0.5rem;
+      }
+      .modal-rule {
+        width: 60px;
+        height: 1px;
+        background: var(--gold-dim);
+        margin: 1rem 0 1.5rem;
+      }
+      .modal-intro {
+        font-family: "Playfair Display", serif;
+        font-style: italic;
+        font-size: 1rem;
+        color: var(--text);
+        line-height: 1.7;
+        margin-bottom: 1.5rem;
+      }
+      .modal-section-title {
+        font-family: "DM Mono", monospace;
+        font-size: 0.6rem;
+        letter-spacing: 0.25em;
+        text-transform: uppercase;
+        color: var(--gold);
+        margin: 1.5rem 0 0.75rem;
+      }
+      .modal-steps {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 0.8rem;
+      }
+      .modal-steps li {
+        display: flex;
+        gap: 1rem;
+        align-items: flex-start;
+      }
+      .step-num {
+        font-family: "Playfair Display", serif;
+        font-size: 1.1rem;
+        font-style: italic;
+        color: var(--gold-dim);
+        min-width: 1.5rem;
+        line-height: 1.4;
+        flex-shrink: 0;
+      }
+      .step-text {
+        font-family: "DM Sans", sans-serif;
+        font-size: 0.88rem;
+        color: var(--text);
+        line-height: 1.6;
+      }
+      .step-text strong {
+        color: var(--cream);
+        font-weight: 500;
+      }
+      .modal-example {
+        background: rgba(201, 168, 76, 0.05);
+        border: 1px solid var(--gold-dim);
+        border-radius: 3px;
+        padding: 1rem 1.25rem;
+        margin-top: 1.25rem;
+      }
+      .ex-label {
+        font-family: "DM Mono", monospace;
+        font-size: 0.58rem;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--gold-dim);
+        margin-bottom: 0.5rem;
+      }
+      .ex-clue {
+        font-family: "Playfair Display", serif;
+        font-style: italic;
+        font-size: 0.9rem;
+        color: var(--text);
+        line-height: 1.6;
+        margin-bottom: 0.6rem;
+      }
+      .ex-answer {
+        font-family: "DM Mono", monospace;
+        font-size: 0.7rem;
+        color: var(--gold);
+        letter-spacing: 0.1em;
+      }
+      .ex-breakdown {
+        font-family: "DM Mono", monospace;
+        font-size: 0.62rem;
+        color: var(--muted);
+        margin-top: 0.25rem;
+      }
+      .ex-breakdown span {
+        color: var(--text);
+      }
+      .modal-footer {
+        margin-top: 2rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid var(--border);
+        display: flex;
+        justify-content: flex-end;
+      }
+
+      @media (max-width: 520px) {
+        .puzzle-card {
+          padding: 1.5rem;
+        }
+        .btn-row {
+          flex-direction: column;
+        }
+        .btn-next {
+          margin-left: 0;
+        }
+        .film-inputs-row {
+          grid-template-columns: 1fr;
+          gap: 0.5rem;
+        }
+        .film-splice,
+        .combine-splice-col {
+          display: none;
+        }
+        .combine-cards {
+          grid-template-columns: 1fr 1fr;
+        }
+        .modal {
+          padding: 1.75rem 1.25rem;
+        }
+      }
+      #confetti-canvas {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 998;
+      }
+      /* ── FOOTER ── */
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 1.5rem 1.5rem 2.5rem;
+  border-top: 1px solid var(--border);
+  max-width: 760px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.footer p {
+  display: flex;
+  align-items: center;
+  margin: 0;
+}
+
+/* Ko-fi button — nudge down slightly so it optically centres with text */
+.footer img {
+  display: block;
+  height: 28px;
+  width: auto;
+  opacity: 0.85;
+  transition: opacity 0.2s;
+}
+.footer img:hover { opacity: 1; }
+
+/* Dividers between items */
+.footer p + p::before {
+  content: '·';
+  margin-right: 1.5rem;
+  color: var(--border);
+  font-family: 'DM Mono', monospace;
+  font-size: 0.75rem;
+}
+
+/* Text links */
+.footer a, .footer a:visited {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s;
+  white-space: nowrap;
+}
+.footer a:hover { color: var(--gold); }
+
+/* Copyright text (the © paragraph has no link wrapping the whole thing) */
+.footer p:last-child {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+}
+
+/* Mobile — stack vertically, hide divider dots */
+@media (max-width: 480px) {
+  .footer {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+  .footer p + p::before { display: none; }
+}
+    </style>
+  </head>
+  <body>
+    <canvas id="confetti-canvas"></canvas>
+    <div id="share-toast">Copied to clipboard ✓</div>
+    <button id="back-to-top" aria-label="Back to top">↑</button>
+
+    <!-- MODAL -->
+    <div class="modal-backdrop" id="modal-backdrop">
+      <div
+        class="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+      >
+        <button class="modal-close" id="modal-close" aria-label="Close">
+          ✕
+        </button>
+        <div class="modal-eyebrow">Rules of the game</div>
+        <h2 id="modal-title">How to Play<br />Natalie Portmanteau</h2>
+        <div class="modal-rule"></div>
+        <p class="modal-intro">
+          Two real movies. One blended plot. Name both films and watch the
+          portmanteau splice together.
+        </p>
+        <div class="modal-section-title">▸ The Rules</div>
+        <ol class="modal-steps">
+          <li>
+            <span class="step-num">1.</span
+            ><span class="step-text"
+              >Read the <strong>blended plot</strong>. It fuses two films whose
+              titles share a word or syllable at the join.</span
+            >
+          </li>
+          <li>
+            <span class="step-num">2.</span
+            ><span class="step-text"
+              >Type each <strong>film title</strong> into its own input —
+              autocomplete draws from the full database. Order doesn't
+              matter.</span
+            >
+          </li>
+          <li>
+            <span class="step-num">3.</span
+            ><span class="step-text"
+              >You get <strong>5 attempts</strong>. A new hint slot
+              <strong>unlocks after each wrong guess</strong> — up to 3 hints
+              total. Choose from years, ratings, or posters.</span
+            >
+          </li>
+          <li>
+            <span class="step-num">4.</span
+            ><span class="step-text"
+              >On solve, the two film cards <strong>combine</strong> to reveal
+              the portmanteau with the shared word highlighted in gold.</span
+            >
+          </li>
+          <li>
+            <span class="step-num">5.</span
+            ><span class="step-text"
+              >Play <strong>Today's Puzzle</strong> — the same puzzle for
+              everyone that day — or hit <strong>Random</strong> for an endless
+              stream.</span
+            >
+          </li>
+        </ol>
+        <div class="modal-example">
+          <div class="ex-label">▸ Example</div>
+          <div class="ex-clue">
+            "A flirtatious concierge unravels a murder plot — while outside, an
+            entire nation descends into genocide."
+          </div>
+          <div class="ex-answer">
+            The Grand Budapest <strong>Hotel</strong> Rwanda
+          </div>
+          <div class="ex-breakdown">
+            <span>The Grand Budapest Hotel</span> (2014) +
+            <span>Hotel Rwanda</span> (2004)
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-primary" id="modal-start-btn">
+            Start Playing →
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+      <p class="eyebrow">A word game for cinephiles</p>
+      <h1>Natalie <em>Port</em>manteau</h1>
+      <div class="title-rule"></div>
+      <div class="tagline-row">
+        <p class="tagline">"Two films. One title. Spot the splice."</p>
+        <button class="how-to-btn" id="how-to-btn">How to Play</button>
+      </div>
+    </header>
+
+    <!-- TABS -->
+    <nav class="tab-nav" role="tablist">
+      <button
+        class="tab-btn active"
+        id="tab-play"
+        role="tab"
+        aria-selected="true"
+        aria-controls="panel-play"
+      >
+        ▸ Play
+      </button>
+      <button
+        class="tab-btn"
+        id="tab-combos"
+        role="tab"
+        aria-selected="false"
+        aria-controls="panel-combos"
+      >
+        All Possible Combos (spoilers)
+      </button>
+    </nav>
+
+    <main>
+      <!-- PLAY -->
+      <div class="panel active" id="panel-play" role="tabpanel">
+        <!-- Mode selector -->
+        <div class="mode-row">
+          <button
+            class="mode-btn active-today"
+            id="mode-today"
+            data-mode="today"
+          >
+            📅 Today's Puzzle
+          </button>
+          <span class="mode-sep">·</span>
+          <button class="mode-btn" id="mode-random" data-mode="random">
+            🎲 Random
+          </button>
+          <span class="mode-date" id="mode-date"></span>
+        </div>
+
+        <div class="puzzle-card" id="puzzle-card">
+          <div class="today-badge" id="today-badge">Today</div>
+          <div class="score-badge" id="score-badge" style="display: none">
+            Puzzle <span id="puzzle-num">1</span> of
+            <span id="puzzle-total">—</span>
+          </div>
+          <p class="puzzle-label">▸ The Plot</p>
+          <p class="clue-text" id="clue-text">Loading…</p>
+        </div>
+
+        <div class="attempts-row" id="attempts-row"></div>
+
+        <!-- Dual inputs -->
+        <div class="films-guess-section" id="films-guess-section">
+          <span class="section-label">Name the two films</span>
+          <div class="film-inputs-row">
+            <div class="film-input-block">
+              <label class="field-label" for="film-input-1">Film One</label>
+              <div class="film-input-wrap">
+                <input
+                  class="film-input"
+                  id="film-input-1"
+                  type="text"
+                  placeholder="Title…"
+                  autocomplete="off"
+                  spellcheck="false"
+                />
+                <div class="ac-list" id="ac-list-1"></div>
+              </div>
+            </div>
+            <div class="film-splice">
+              <span class="film-splice-plus" id="splice-plus">+</span>
+            </div>
+            <div class="film-input-block">
+              <label class="field-label" for="film-input-2">Film Two</label>
+              <div class="film-input-wrap">
+                <input
+                  class="film-input"
+                  id="film-input-2"
+                  type="text"
+                  placeholder="Title…"
+                  autocomplete="off"
+                  spellcheck="false"
+                />
+                <div class="ac-list" id="ac-list-2"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="feedback"></div>
+        <div class="combine-area" id="combine-area" style="display: none"></div>
+
+        <div class="btn-row">
+          <button class="btn btn-primary" id="submit-btn">Submit</button>
+          <button class="btn btn-ghost" id="give-up-btn">Give Up</button>
+          <button class="btn btn-share" id="share-btn">⬡ Share</button>
+          <button class="btn btn-next" id="next-btn" style="display: none">
+            Next →
+          </button>
+        </div>
+
+        <hr class="rule" />
+
+        <div class="hints-header">
+          <p class="hints-label">▸ Hints</p>
+          <p class="hints-counter" id="hints-counter">
+            <span class="hr" id="hr-num">0</span> of 3 unlocked — earn one per
+            wrong guess
+          </p>
+        </div>
+        <div class="hint-slots" id="hint-slots"></div>
+
+        <div class="stats-bar">
+          <div class="stat">
+            <span class="stat-value" id="stat-solved">0</span
+            ><span class="stat-label">Solved</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" id="stat-streak">0</span
+            ><span class="stat-label">Streak</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" id="stat-avg">—</span
+            ><span class="stat-label">Avg Guesses</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- COMBOS -->
+      <div class="panel" id="panel-combos" role="tabpanel">
+        <div class="combos-header">
+          <h2>The Full Bill</h2>
+          <p>
+            All algorithmically-detected portmanteau pairs from the top 10,000
+            films in the
+            <a
+              href="https://www.kaggle.com/datasets/asaniczka/tmdb-movies-dataset-2023-930k-movies/versions/880?resource=download"
+              target="_blank"
+              >TMDB dataset</a
+            >.
+          </p>
+        </div>
+
+        <!-- Progress strip -->
+        <div class="combos-progress" id="combos-progress">
+          <span class="combos-progress-text" id="combos-progress-text"
+            >Loading…</span
+          >
+          <div class="combos-progress-bar-wrap">
+            <div
+              class="combos-progress-bar"
+              id="combos-progress-bar"
+              style="width: 0%"
+            ></div>
+          </div>
+        </div>
+
+        <!-- Tier row -->
+        <div class="tier-row">
+          <span class="tier-label">Film fame</span>
+          <div class="tier-btns">
+            <button class="tier-btn" data-tier="100">Top 100</button>
+            <button class="tier-btn" data-tier="500">Top 500</button>
+            <button class="tier-btn" data-tier="1000">Top 1,000</button>
+            <button class="tier-btn active" data-tier="10000">
+              Top 10,000
+            </button>
+          </div>
+        </div>
+
+        <!-- Status filter + search -->
+        <div class="combos-filter-row">
+          <div class="combos-search-wrap">
+            <span class="search-icon">⌕</span>
+            <input
+              type="text"
+              id="combos-search"
+              placeholder="Search titles…"
+              autocomplete="off"
+            />
+          </div>
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="playable">▶ Playable</button>
+          <button class="filter-btn" data-filter="solved">Solved</button>
+          <button class="filter-btn" data-filter="unseen">Unseen</button>
+          <span class="combos-count" id="combos-count"></span>
+        </div>
+
+        <!-- Overlap type + sort + surprise + franchise -->
+        <div class="combos-filter-row2">
+          <span class="overlap-label">Overlap</span>
+          <button class="overlap-btn active" data-overlap="all">All</button>
+          <button class="overlap-btn" data-overlap="exact">Exact word</button>
+          <button class="overlap-btn" data-overlap="prefix">
+            Syllable splice
+          </button>
+          <span class="sort-label">Sort</span>
+          <button class="sort-btn active" data-sort="fame">Fame</button>
+          <button class="sort-btn" data-sort="az">A–Z</button>
+          <button class="sort-btn" data-sort="year">Year</button>
+          <button class="combos-surprise-btn" id="combos-surprise-btn">
+            🎲 Surprise Me
+          </button>
+        </div>
+       <!-- <div
+          class="combos-filter-row2"
+          style="border-top: none; padding-top: 0.4rem"
+        >
+          <span class="overlap-label">Franchise</span>
+          <button class="franchise-btn active" data-franchise="all">All</button>
+           <button class="franchise-btn" data-franchise="hide">Hide franchise pairs</button>
+      <button class="franchise-btn" data-franchise="only">Franchise pairs only</button>
+        </div>-->
+
+        <div class="combos-list" id="combos-list"></div>
+      </div>
+    </main>
+      <footer class="footer">
+        <p>
+          <a href="https://ko-fi.com/L4L11MWQS3" target="_blank"
+            ><img
+              height="36"
+              style="border: 0px; height: 36px"
+              src="https://storage.ko-fi.com/cdn/kofi3.png?v=6"
+              border="0"
+              alt="Buy Me a Coffee at ko-fi.com"
+          /></a>
+        </p>
+        <p>
+          <a
+            href="https://github.com/kyletscheer/natalie_portmanteau"
+            target="_blank"
+            rel="noopener"
+            class="footer-view-code-btn minimal-link"
+            title="View the source code for this website on GitHub"
+          >
+            <i class="fab fa-github"></i> View Code on GitHub
+          </a>
+        </p>
+        <p>
+          &copy; 2026
+          <a href="https://kylescheer.com" target="_blank" rel="noopener"
+            >&ThinSpace; Kyle Scheer</a
+          >
+        </p>
+      </footer>
+    <script>
+      // ═══════════════ CONSTANTS ═══════════════
+      const MAX_ATTEMPTS = 5;
+      const MAX_HINTS = 3;
+      const HINT_UNLOCK_AT = [1, 2, 3];
+      const LS_KEY = "np_v1"; // localStorage namespace
+
+      const HINT_TYPES = [
+        { key: "year1", label: "Film 1 Year", icon: "📅" },
+        { key: "year2", label: "Film 2 Year", icon: "📅" },
+        { key: "rating1", label: "Film 1 Rating", icon: "★" },
+        { key: "rating2", label: "Film 2 Rating", icon: "★" },
+        { key: "poster1", label: "Film 1 Poster", icon: "🎬" },
+        { key: "poster2", label: "Film 2 Poster", icon: "🎬" },
+      ];
+
+      // ═══════════════ DATA ═══════════════
+      let PUZZLES = [];
+      let ALL_FILM_TITLES = [];
+      let combosData = null;
+      let combosLoaded = false;
+      let combosError = false;
+
+      // ═══════════════ STATE ═══════════════
+      // Persisted to localStorage
+      let persist = {
+        solvedIds: [], // portmanteau strings
+        failedIds: [],
+        stats: { solved: 0, streak: 0, totalGuesses: 0, gamesPlayed: 0 },
+        todayDate: "", // YYYY-MM-DD of last today's puzzle played
+        todayState: null, // {attempts, hintsUsed, solved, givenUp} for today's puzzle
+      };
+
+      // Session state (not persisted)
+      let state = {
+        puzzleIndex: 0,
+        mode: "today", // 'today' | 'random'
+        attempts: [],
+        solved: false,
+        givenUp: false,
+        hintsUnlocked: 0,
+        hintsUsed: [],
+      };
+
+      // Derived sets from persist (fast lookup)
+      let solvedSet = new Set();
+      let failedSet = new Set();
+
+      // Combos panel
+      let selectedTier = 10000;
+      let currentFilter = "all";
+      let combosSearch = "";
+      let overlapFilter = "all"; // 'all' | 'exact' | 'prefix'
+      let sortOrder = "fame"; // 'fame' | 'az' | 'year'
+      let franchiseFilter = "all"; // 'all' | 'hide' | 'only'
+
+      // ═══════════════ LOCALSTORAGE ═══════════════
+      function lsSave() {
+        persist.solvedIds = [...solvedSet];
+        persist.failedIds = [...failedSet];
+        try {
+          localStorage.setItem(LS_KEY, JSON.stringify(persist));
+        } catch (e) {}
+      }
+
+      function lsLoad() {
+        try {
+          const raw = localStorage.getItem(LS_KEY);
+          if (!raw) return;
+          const saved = JSON.parse(raw);
+          // Merge carefully so new fields aren't lost
+          if (saved.solvedIds) persist.solvedIds = saved.solvedIds;
+          if (saved.failedIds) persist.failedIds = saved.failedIds;
+          if (saved.stats) persist.stats = { ...persist.stats, ...saved.stats };
+          if (saved.todayDate) persist.todayDate = saved.todayDate;
+          if (saved.todayState) persist.todayState = saved.todayState;
+        } catch (e) {}
+        solvedSet = new Set(persist.solvedIds);
+        failedSet = new Set(persist.failedIds);
+      }
+
+      // ═══════════════ SEEDED RANDOM (LCG) ═══════════════
+      // Used to deterministically pick today's puzzle from the date.
+      function seededRand(seed) {
+        let s = seed;
+        return function () {
+          s = (s * 1664525 + 1013904223) & 0xffffffff;
+          return (s >>> 0) / 0xffffffff;
+        };
+      }
+
+      function todayString() {
+        const d = new Date();
+        return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+      }
+
+      function dateSeed(dateStr) {
+        // Turn YYYY-MM-DD into a stable integer
+        return dateStr
+          .split("-")
+          .reduce((acc, n, i) => acc + parseInt(n) * [10000, 100, 1][i], 0);
+      }
+
+      function getTodayPuzzleIndex() {
+        const rand = seededRand(dateSeed(todayString()));
+        // Use one random draw to pick an index into the playable puzzles array
+        return Math.floor(rand() * PUZZLES.length);
+      }
+
+      // ═══════════════ INIT ═══════════════
+      async function init() {
+        lsLoad();
+
+        try {
+          const res = await fetch("puzzles.json");
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          const json = await res.json();
+          combosData = json.combos || [];
+          combosLoaded = true;
+
+          const seen = new Set();
+          combosData.forEach((c) => {
+            [c.movie1, c.movie2].forEach((m) => {
+              if (!seen.has(m.title)) {
+                seen.add(m.title);
+                ALL_FILM_TITLES.push({ title: m.title, year: m.year });
+              }
+            });
+          });
+          ALL_FILM_TITLES.sort((a, b) => a.title.localeCompare(b.title));
+
+          PUZZLES = combosData
+            .filter((c) => c.clue && c.clue.trim())
+            .map((c) => ({
+              id: c.portmanteau,
+              clue: c.clue,
+              answer: c.portmanteau,
+              overlap: c.overlap,
+              movie1: c.movie1,
+              movie2: c.movie2,
+            }));
+
+          // Stable sort by portmanteau so today's puzzle is consistent regardless of JSON order
+          PUZZLES.sort((a, b) => a.answer.localeCompare(b.answer));
+
+          document.getElementById("puzzle-total").textContent = PUZZLES.length;
+
+          [100, 500, 1000, 10000].forEach((t) => {
+            const n = combosData.filter(
+              (c) => c.qualifying_tiers && c.qualifying_tiers.includes(t),
+            ).length;
+            const btn = document.querySelector(`.tier-btn[data-tier="${t}"]`);
+            if (btn)
+              btn.innerHTML =
+                btn.textContent.trim() +
+                `<span class="tier-count">(${n.toLocaleString()})</span>`;
+          });
+
+          if (PUZZLES.length === 0) {
+            document.getElementById("clue-text").textContent =
+              'No playable puzzles yet — add a "clue" to a combo in puzzles.json.';
+            document.getElementById("submit-btn").disabled = true;
+            document.getElementById("give-up-btn").style.display = "none";
+            return;
+          }
+
+          updateStats();
+          setMode("today"); // start on today's puzzle
+        } catch (e) {
+          combosError = true;
+          document.getElementById("clue-text").textContent =
+            "Could not load puzzles.json. Run the pipeline and serve over HTTP.";
+          document.getElementById("submit-btn").disabled = true;
+          document.getElementById("give-up-btn").style.display = "none";
+          document.getElementById("puzzle-total").textContent = "0";
+        }
+      }
+
+      // ═══════════════ MODE SWITCHING ═══════════════
+      function setMode(mode) {
+        state.mode = mode;
+
+        document
+          .getElementById("mode-today")
+          .classList.toggle("active-today", mode === "today");
+        document.getElementById("mode-today").classList.toggle("active", false);
+        document
+          .getElementById("mode-random")
+          .classList.toggle("active", mode === "random");
+        document
+          .getElementById("mode-random")
+          .classList.toggle("active-today", false);
+
+        const todayBadge = document.getElementById("today-badge");
+        const scoreBadge = document.getElementById("score-badge");
+
+        if (mode === "today") {
+          document.getElementById("mode-date").textContent = todayString();
+          todayBadge.classList.add("show");
+          scoreBadge.style.display = "none";
+
+          state.puzzleIndex = getTodayPuzzleIndex();
+          const dateStr = todayString();
+
+          // Restore today's saved state if same date
+          if (persist.todayDate === dateStr && persist.todayState) {
+            restoreTodayState();
+          } else {
+            // New day — clear old today state
+            persist.todayDate = dateStr;
+            persist.todayState = null;
+            lsSave();
+            loadPuzzle();
+          }
+        } else {
+          // Random mode
+          document.getElementById("mode-date").textContent = "";
+          todayBadge.classList.remove("show");
+          scoreBadge.style.display = "";
+          pickRandomPuzzle();
+        }
+      }
+
+      function pickRandomPuzzle() {
+        // Pick a puzzle not in solvedSet or failedSet if possible, else any
+        const unseen = PUZZLES.filter(
+          (p) => !solvedSet.has(p.answer) && !failedSet.has(p.answer),
+        );
+        const pool = unseen.length > 0 ? unseen : PUZZLES;
+        state.puzzleIndex = PUZZLES.indexOf(
+          pool[Math.floor(Math.random() * pool.length)],
+        );
+        loadPuzzle();
+      }
+
+      document
+        .getElementById("mode-today")
+        .addEventListener("click", () => setMode("today"));
+      document
+        .getElementById("mode-random")
+        .addEventListener("click", () => setMode("random"));
+
+      // ═══════════════ RESTORE TODAY'S STATE ═══════════════
+      function restoreTodayState() {
+        const ts = persist.todayState;
+        state.attempts = ts.attempts || [];
+        state.hintsUnlocked = ts.hintsUnlocked || 0;
+        state.hintsUsed = ts.hintsUsed || [];
+        state.solved = ts.solved || false;
+        state.givenUp = ts.givenUp || false;
+
+        const p = PUZZLES[state.puzzleIndex];
+        const card = document.getElementById("puzzle-card");
+        card.style.animation = "none";
+        void card.offsetWidth;
+        card.style.animation = "fadeUp .5s ease both";
+        document.getElementById("puzzle-num").textContent =
+          state.puzzleIndex + 1;
+        document.getElementById("clue-text").textContent = p.clue;
+
+        resetInputUI();
+        renderAttemptDots();
+        renderHintSlots();
+        updateHintsCounter();
+
+        if (state.solved || state.givenUp) {
+          showCombineAnim(p, state.solved);
+          endPuzzle();
+          if (state.solved) fullyUnblurPosters();
+          document.getElementById("share-btn").classList.add("show");
+        }
+      }
+
+      function saveTodayState() {
+        if (state.mode !== "today") return;
+        persist.todayState = {
+          attempts: state.attempts,
+          hintsUnlocked: state.hintsUnlocked,
+          hintsUsed: state.hintsUsed,
+          solved: state.solved,
+          givenUp: state.givenUp,
+        };
+        lsSave();
+      }
+
+      // ═══════════════ TABS / MODAL ═══════════════
+      document
+        .getElementById("tab-play")
+        .addEventListener("click", () => switchTab("play"));
+      document
+        .getElementById("tab-combos")
+        .addEventListener("click", () => switchTab("combos"));
+
+      function switchTab(t) {
+        ["play", "combos"].forEach((n) => {
+          document
+            .getElementById("tab-" + n)
+            .classList.toggle("active", n === t);
+          document
+            .getElementById("tab-" + n)
+            .setAttribute("aria-selected", n === t);
+          document
+            .getElementById("panel-" + n)
+            .classList.toggle("active", n === t);
+        });
+        if (t === "combos") initCombosPanel();
+        updateBackToTop();
+      }
+
+      document
+        .getElementById("how-to-btn")
+        .addEventListener("click", openModal);
+      document
+        .getElementById("modal-close")
+        .addEventListener("click", closeModal);
+      document
+        .getElementById("modal-start-btn")
+        .addEventListener("click", () => {
+          closeModal();
+          switchTab("play");
+        });
+      document
+        .getElementById("modal-backdrop")
+        .addEventListener("click", (e) => {
+          if (e.target.id === "modal-backdrop") closeModal();
+        });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeModal();
+      });
+      function openModal() {
+        document.getElementById("modal-backdrop").classList.add("open");
+        document.body.style.overflow = "hidden";
+      }
+      function closeModal() {
+        document.getElementById("modal-backdrop").classList.remove("open");
+        document.body.style.overflow = "";
+      }
+
+      // ═══════════════ LOAD PUZZLE ═══════════════
+      function loadPuzzle() {
+        state.attempts = [];
+        state.solved = false;
+        state.givenUp = false;
+        state.hintsUnlocked = 0;
+        state.hintsUsed = [];
+
+        const p = PUZZLES[state.puzzleIndex];
+        const card = document.getElementById("puzzle-card");
+        card.style.animation = "none";
+        void card.offsetWidth;
+        card.style.animation = "fadeUp .5s ease both";
+
+        document.getElementById("puzzle-num").textContent =
+          state.puzzleIndex + 1;
+        document.getElementById("clue-text").textContent = p.clue;
+
+        resetInputUI();
+        renderAttemptDots();
+        renderHintSlots();
+        updateHintsCounter();
+      }
+
+      function resetInputUI() {
+        ["film-input-1", "film-input-2"].forEach((id) => {
+          const el = document.getElementById(id);
+          el.value = "";
+          el.disabled = false;
+          el.classList.remove("correct-set", "shake");
+        });
+        document.getElementById("splice-plus").classList.remove("active");
+        document.getElementById("feedback").textContent = "";
+        document.getElementById("feedback").className = "";
+        document.getElementById("combine-area").style.display = "none";
+        document.getElementById("combine-area").innerHTML = "";
+        document.getElementById("submit-btn").disabled = false;
+        document.getElementById("give-up-btn").style.display = "";
+        document.getElementById("next-btn").style.display = "none";
+        document.getElementById("share-btn").classList.remove("show");
+      }
+
+      // ═══════════════ AUTOCOMPLETE ═══════════════
+      const acIdx = { 1: -1, 2: -1 };
+
+      function setupAC(n) {
+        const input = document.getElementById("film-input-" + n);
+        const list = document.getElementById("ac-list-" + n);
+
+        input.addEventListener("input", function () {
+          const val = this.value.trim();
+          acIdx[n] = -1;
+          if (!val) {
+            list.classList.remove("open");
+            list.innerHTML = "";
+            return;
+          }
+          const re = new RegExp("(" + esc(val) + ")", "gi");
+          const matches = ALL_FILM_TITLES.filter((f) =>
+            f.title.toLowerCase().includes(val.toLowerCase()),
+          ).slice(0, 8);
+          if (!matches.length) {
+            list.classList.remove("open");
+            list.innerHTML = "";
+            return;
+          }
+          list.innerHTML = matches
+            .map(
+              (f) =>
+                `<div class="ac-item" data-val="${escHtml(f.title)}">` +
+                f.title.replace(re, "<mark>$1</mark>") +
+                `<span style="color:var(--muted);font-size:.75em;margin-left:.5rem">${f.year || ""}</span></div>`,
+            )
+            .join("");
+          list.classList.add("open");
+          list.querySelectorAll(".ac-item").forEach((item) => {
+            item.addEventListener("mousedown", (e) => {
+              e.preventDefault();
+              input.value = item.dataset.val;
+              list.classList.remove("open");
+              updateSplicePlus();
+            });
+          });
+        });
+
+        input.addEventListener("keydown", function (e) {
+          const items = list.querySelectorAll(".ac-item");
+          if (e.key === "ArrowDown") {
+            e.preventDefault();
+            acIdx[n] = Math.min(acIdx[n] + 1, items.length - 1);
+            items.forEach((el, i) =>
+              el.classList.toggle("active", i === acIdx[n]),
+            );
+            if (items[acIdx[n]]) this.value = items[acIdx[n]].dataset.val;
+          } else if (e.key === "ArrowUp") {
+            e.preventDefault();
+            acIdx[n] = Math.max(acIdx[n] - 1, -1);
+            items.forEach((el, i) =>
+              el.classList.toggle("active", i === acIdx[n]),
+            );
+          } else if (e.key === "Enter") {
+            e.preventDefault();
+            if (acIdx[n] >= 0 && items[acIdx[n]]) {
+              this.value = items[acIdx[n]].dataset.val;
+              list.classList.remove("open");
+              updateSplicePlus();
+            } else submitGuess();
+          } else if (e.key === "Escape") list.classList.remove("open");
+        });
+
+        input.addEventListener("blur", () =>
+          setTimeout(() => list.classList.remove("open"), 150),
+        );
+        input.addEventListener("input", updateSplicePlus);
+      }
+
+      function updateSplicePlus() {
+        const v1 = document.getElementById("film-input-1").value.trim();
+        const v2 = document.getElementById("film-input-2").value.trim();
+        document
+          .getElementById("splice-plus")
+          .classList.toggle("active", !!(v1 && v2));
+      }
+
+      document.addEventListener("click", (e) => {
+        if (!e.target.closest(".film-input-wrap"))
+          document
+            .querySelectorAll(".ac-list")
+            .forEach((l) => l.classList.remove("open"));
+      });
+
+      // ═══════════════ SUBMIT ═══════════════
+      document
+        .getElementById("submit-btn")
+        .addEventListener("click", submitGuess);
+
+      function submitGuess() {
+        if (state.solved || state.givenUp) return;
+        const g1 = document.getElementById("film-input-1").value.trim();
+        const g2 = document.getElementById("film-input-2").value.trim();
+
+        if (!g1 || !g2) {
+          setFeedback("Name both films before submitting.", "wrong");
+          if (!g1) shakeInput("film-input-1");
+          if (!g2) shakeInput("film-input-2");
+          return;
+        }
+
+        const p = PUZZLES[state.puzzleIndex];
+        const m1 = p.movie1.title.toLowerCase();
+        const m2 = p.movie2.title.toLowerCase();
+        const correct =
+          (g1.toLowerCase() === m1 && g2.toLowerCase() === m2) ||
+          (g1.toLowerCase() === m2 && g2.toLowerCase() === m1);
+
+        state.attempts.push({ g1, g2, correct });
+        renderAttemptDots();
+
+        if (correct) {
+          state.solved = true;
+          solvedSet.add(p.answer);
+          persist.stats.solved++;
+          persist.stats.streak++;
+          persist.stats.totalGuesses += state.attempts.length;
+          persist.stats.gamesPlayed++;
+          lsSave();
+          saveTodayState();
+
+          document.getElementById("film-input-1").classList.add("correct-set");
+          document.getElementById("film-input-2").classList.add("correct-set");
+          setFeedback("✓ Both films identified!", "correct");
+          setInputsDisabled(true);
+          showCombineAnim(p, true);
+          endPuzzle();
+          setTimeout(launchConfetti, 700);
+          updateStats();
+          fullyUnblurPosters();
+          document.getElementById("share-btn").classList.add("show");
+        } else {
+          shakeInput("film-input-1");
+          shakeInput("film-input-2");
+
+          const wrongCount = state.attempts.filter((a) => !a.correct).length;
+          const remaining = MAX_ATTEMPTS - state.attempts.length;
+          const newUnlocked = HINT_UNLOCK_AT.filter(
+            (n) => wrongCount >= n,
+          ).length;
+
+          if (newUnlocked > state.hintsUnlocked) {
+            state.hintsUnlocked = Math.min(newUnlocked, MAX_HINTS);
+            renderHintSlots();
+            updateHintsCounter();
+            setFeedback(
+              `✗ Not quite — a hint is now available. ${remaining} attempt${remaining !== 1 ? "s" : ""} left.`,
+              "wrong",
+            );
+          } else {
+            setFeedback(
+              `✗ Not quite. ${remaining} attempt${remaining !== 1 ? "s" : ""} remaining.`,
+              "wrong",
+            );
+          }
+
+          document.getElementById("film-input-1").value = "";
+          document.getElementById("film-input-2").value = "";
+          document.getElementById("splice-plus").classList.remove("active");
+          document
+            .querySelectorAll(".ac-list")
+            .forEach((l) => l.classList.remove("open"));
+
+          saveTodayState();
+          if (remaining <= 0) giveUp();
+        }
+      }
+
+      function shakeInput(id) {
+        const el = document.getElementById(id);
+        el.classList.add("shake");
+        setTimeout(() => el.classList.remove("shake"), 400);
+      }
+
+      document.getElementById("give-up-btn").addEventListener("click", giveUp);
+
+      function giveUp() {
+        const p = PUZZLES[state.puzzleIndex];
+        state.givenUp = true;
+        failedSet.add(p.answer);
+        persist.stats.streak = 0;
+        persist.stats.gamesPlayed++;
+        lsSave();
+        saveTodayState();
+
+        setInputsDisabled(true);
+        document.getElementById("submit-btn").disabled = true;
+        setFeedback("The answer is revealed below.", "hint-msg");
+        showCombineAnim(p, false);
+        endPuzzle();
+        updateStats();
+        fullyUnblurPosters();
+        document.getElementById("share-btn").classList.add("show");
+      }
+
+      function setInputsDisabled(d) {
+        ["film-input-1", "film-input-2"].forEach(
+          (id) => (document.getElementById(id).disabled = d),
+        );
+      }
+
+      function endPuzzle() {
+        setInputsDisabled(true);
+        document.getElementById("submit-btn").disabled = true;
+        document.getElementById("give-up-btn").style.display = "none";
+        document.getElementById("next-btn").style.display =
+          state.mode === "random" ? "" : "none";
+      }
+
+      document.getElementById("next-btn").addEventListener("click", () => {
+        pickRandomPuzzle();
+      });
+
+      // ═══════════════ SHARE ═══════════════
+      document
+        .getElementById("share-btn")
+        .addEventListener("click", shareResult);
+
+      function shareResult() {
+        const p = PUZZLES[state.puzzleIndex];
+        const isToday = state.mode === "today";
+        const dateStr = todayString();
+
+        // Build emoji grid from attempts
+        const dots = state.attempts
+          .map((a) => (a.correct ? "🟩" : "🟥"))
+          .join("");
+        const outcome = state.solved
+          ? `Solved in ${state.attempts.length} guess${state.attempts.length !== 1 ? "es" : ""}`
+          : "Could not solve";
+
+        const lines = [
+          `Natalie Portmanteau 🎬`,
+          isToday ? `Today's Puzzle · ${dateStr}` : `Random Puzzle`,
+          ``,
+          dots,
+          outcome,
+          ``,
+          p.answer, // reveal the answer in the share text (they've finished)
+          ``,
+          `kylescheer.com/natalie_portmanteau`,
+        ];
+
+        const text = lines.join("\n");
+
+        navigator.clipboard
+          .writeText(text)
+          .then(() => {
+            showToast("Copied to clipboard ✓");
+          })
+          .catch(() => {
+            // Fallback for older browsers
+            const ta = document.createElement("textarea");
+            ta.value = text;
+            ta.style.position = "fixed";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            document.body.removeChild(ta);
+            showToast("Copied to clipboard ✓");
+          });
+      }
+
+      function showToast(msg) {
+        const toast = document.getElementById("share-toast");
+        toast.textContent = msg;
+        toast.classList.add("show");
+        setTimeout(() => toast.classList.remove("show"), 2200);
+      }
+
+      // ═══════════════ COMBINING ANIMATION ═══════════════
+      function showCombineAnim(p, wasCorrect) {
+        const area = document.getElementById("combine-area");
+        area.style.display = "block";
+        area.className = "combine-area" + (wasCorrect ? "" : " wrong-reveal");
+
+        const ovRe = new RegExp("(" + esc(p.overlap) + ")", "i");
+        const highlighted = escHtml(p.answer).replace(
+          ovRe,
+          '<span class="ov">$1</span>',
+        );
+
+        area.innerHTML = `
+    <div class="combine-cards">
+      <div class="film-reveal-card card-a${wasCorrect ? " merging" : ""}">
+        <div class="film-reveal-label">Film One</div>
+        <div class="film-reveal-title">${escHtml(p.movie1.title)}</div>
+        <div class="film-reveal-year">${p.movie1.year || ""}</div>
+      </div>
+      <div class="combine-splice-col"><span class="combine-splice-sym">+</span></div>
+      <div class="film-reveal-card card-b${wasCorrect ? " merging" : ""}">
+        <div class="film-reveal-label">Film Two</div>
+        <div class="film-reveal-title">${escHtml(p.movie2.title)}</div>
+        <div class="film-reveal-year">${p.movie2.year || ""}</div>
+      </div>
+    </div>
+    <div class="portmanteau-reveal">
+      <div class="portmanteau-reveal-label">${wasCorrect ? "✓ The splice" : "✗ The answer was"}</div>
+      <div class="portmanteau-reveal-title">${highlighted}</div>
+    </div>`;
+      }
+
+      // ═══════════════ ATTEMPT DOTS ═══════════════
+      function renderAttemptDots() {
+        const row = document.getElementById("attempts-row");
+        row.innerHTML = "";
+        for (let i = 0; i < MAX_ATTEMPTS; i++) {
+          const d = document.createElement("div");
+          d.className = "attempt-dot";
+          if (i < state.attempts.length)
+            d.classList.add(state.attempts[i].correct ? "correct" : "wrong");
+          row.appendChild(d);
+        }
+        const lbl = document.createElement("span");
+        lbl.className = "attempts-label";
+        const n = state.attempts.length;
+        lbl.textContent =
+          n === 0 ? "0 guesses" : `${n} guess${n !== 1 ? "es" : ""}`;
+        row.appendChild(lbl);
+      }
+
+      // ═══════════════ HINTS ═══════════════
+      function updateHintsCounter() {
+        document.getElementById("hr-num").textContent = state.hintsUnlocked;
+      }
+
+      function renderHintSlots() {
+        const container = document.getElementById("hint-slots");
+        container.innerHTML = "";
+
+        for (let slot = 0; slot < MAX_HINTS; slot++) {
+          const div = document.createElement("div");
+          const used = state.hintsUsed.find((h) => h.slot === slot);
+          const unlocked = slot < state.hintsUnlocked;
+
+          if (used) {
+            div.className = "hint-slot revealed";
+            div.innerHTML = buildRevealedHTML(slot, used.type);
+          } else if (unlocked) {
+            div.className = "hint-slot unlocked-empty";
+            const usedTypes = state.hintsUsed.map((h) => h.type);
+            const available = HINT_TYPES.filter(
+              (t) => !usedTypes.includes(t.key),
+            );
+            div.innerHTML = `<div class="hint-choices">${available
+              .map(
+                (t) =>
+                  `<button class="hint-choice-btn" data-slot="${slot}" data-type="${t.key}">${t.icon} ${t.label}</button>`,
+              )
+              .join("")}</div>`;
+          } else {
+            div.className = "hint-slot locked";
+            const needed = HINT_UNLOCK_AT[slot];
+            div.innerHTML = `<span class="hint-slot-lock-text">🔒 Unlocks after ${needed} wrong guess${needed !== 1 ? "es" : ""}</span>`;
+          }
+          container.appendChild(div);
+        }
+
+        container.querySelectorAll(".hint-choice-btn").forEach((btn) => {
+          btn.addEventListener("click", () =>
+            useHint(parseInt(btn.dataset.slot), btn.dataset.type),
+          );
+        });
+
+        setTimeout(() => {
+          container
+            .querySelectorAll(".hint-poster-img:not(.partial):not(.full)")
+            .forEach((img) => img.classList.add("partial"));
+        }, 120);
+      }
+
+      function useHint(slot, type) {
+        if (state.solved || state.givenUp) return;
+        if (state.hintsUsed.find((h) => h.slot === slot)) return;
+        state.hintsUsed.push({ slot, type });
+        renderHintSlots();
+        updateHintsCounter();
+        setFeedback("Hint revealed.", "hint-msg");
+        saveTodayState();
+      }
+
+      function buildRevealedHTML(slot, type) {
+        const p = PUZZLES[state.puzzleIndex];
+        if (!p) return "";
+        const done = state.solved || state.givenUp;
+
+        if (type === "poster1" || type === "poster2") {
+          const m = type === "poster1" ? p.movie1 : p.movie2;
+          const lbl = type === "poster1" ? "Film One" : "Film Two";
+          const url = m.posterUrl || "";
+          return `<div class="hint-slot-icon">🎬</div>
+      <div class="hint-slot-content">
+        <div class="hint-slot-type">${lbl} — Poster</div>
+        <div class="hint-poster-row">
+          ${url ? `<img class="hint-poster-img" src="${url}" alt="poster" crossorigin="anonymous">` : ""}
+          <div class="hint-poster-meta">
+            Composition visible — title text obscured until solve.
+            <span class="film-name-reveal${done ? " show" : ""}">${m.title}</span>
+          </div>
+        </div>
+      </div>`;
+        }
+
+        const map = {
+          year1: ["Film One — Release Year", p.movie1.year, "📅"],
+          year2: ["Film Two — Release Year", p.movie2.year, "📅"],
+          rating1: ["Film One — TMDB Rating", `★ ${p.movie1.rating}/10`, "★"],
+          rating2: ["Film Two — TMDB Rating", `★ ${p.movie2.rating}/10`, "★"],
+        };
+        const [lbl, val, icon] = map[type];
+        return `<div class="hint-slot-icon">${icon}</div>
+    <div class="hint-slot-content">
+      <div class="hint-slot-type">${lbl}</div>
+      <div class="hint-slot-value">${val}</div>
+    </div>`;
+      }
+
+      function fullyUnblurPosters() {
+        document.querySelectorAll(".hint-poster-img").forEach((img) => {
+          img.classList.remove("partial");
+          img.classList.add("full");
+        });
+        document
+          .querySelectorAll(".film-name-reveal")
+          .forEach((el) => el.classList.add("show"));
+      }
+
+      new MutationObserver(() => {
+        document
+          .querySelectorAll(".hint-poster-img:not(.partial):not(.full)")
+          .forEach((img) => {
+            setTimeout(() => {
+              if (!img.classList.contains("full")) img.classList.add("partial");
+            }, 120);
+          });
+      }).observe(document.getElementById("hint-slots"), {
+        childList: true,
+        subtree: true,
+      });
+
+      // ═══════════════ BACK TO TOP ═══════════════
+      const backBtn = document.getElementById("back-to-top");
+
+      function updateBackToTop() {
+        const inCombos = document
+          .getElementById("panel-combos")
+          .classList.contains("active");
+        backBtn.classList.toggle("visible", inCombos && window.scrollY > 400);
+      }
+
+      window.addEventListener("scroll", updateBackToTop, { passive: true });
+      backBtn.addEventListener("click", () =>
+        window.scrollTo({ top: 0, behavior: "smooth" }),
+      );
+
+      // ═══════════════ COMBOS PANEL ═══════════════
+      function initCombosPanel() {
+        if (!combosLoaded && !combosError) {
+          document.getElementById("combos-list").innerHTML =
+            '<div class="combos-loading">Loading…</div>';
+          return;
+        }
+        if (combosError) {
+          document.getElementById("combos-list").innerHTML =
+            '<div class="combos-error"><strong>puzzles.json not found.</strong><br>Run the pipeline script and serve files over HTTP.</div>';
+          return;
+        }
+        renderCombos();
+      }
+
+      function renderCombos() {
+        if (!combosLoaded) return;
+        const list = document.getElementById("combos-list");
+
+        // --- Base: tier filter ---
+        let filtered = combosData.filter(
+          (c) =>
+            c.qualifying_tiers && c.qualifying_tiers.includes(selectedTier),
+        );
+
+        // --- Search ---
+        if (combosSearch) {
+          const q = combosSearch.toLowerCase();
+          filtered = filtered.filter(
+            (c) =>
+              c.portmanteau.toLowerCase().includes(q) ||
+              c.movie1.title.toLowerCase().includes(q) ||
+              c.movie2.title.toLowerCase().includes(q),
+          );
+        }
+
+        // --- Status filter ---
+        if (currentFilter === "playable")
+          filtered = filtered.filter((c) => c.clue && c.clue.trim());
+        else if (currentFilter === "solved")
+          filtered = filtered.filter((c) => solvedSet.has(c.portmanteau));
+        else if (currentFilter === "unseen")
+          filtered = filtered.filter((c) => !solvedSet.has(c.portmanteau));
+
+        // --- Overlap type filter ---
+        if (overlapFilter === "exact")
+          filtered = filtered.filter((c) => c.overlap_type === "exact");
+        if (overlapFilter === "prefix")
+          filtered = filtered.filter((c) => c.overlap_type === "prefix");
+
+        // --- Franchise filter ---
+        if (franchiseFilter === "hide")
+          filtered = filtered.filter((c) => !c.franchise_pair);
+        if (franchiseFilter === "only")
+          filtered = filtered.filter((c) => c.franchise_pair);
+
+        // --- Sort ---
+        if (sortOrder === "az") {
+          filtered = [...filtered].sort((a, b) =>
+            a.portmanteau.localeCompare(b.portmanteau),
+          );
+        } else if (sortOrder === "year") {
+          filtered = [...filtered].sort((a, b) => {
+            const ya = Math.min(a.movie1.year || 9999, a.movie2.year || 9999);
+            const yb = Math.min(b.movie1.year || 9999, b.movie2.year || 9999);
+            return yb - ya; // newest first
+          });
+        }
+        // 'fame' is already the default order from JSON (sorted by max_rank)
+
+        // --- Progress strip ---
+        const playableInTier = combosData.filter(
+          (c) =>
+            c.qualifying_tiers &&
+            c.qualifying_tiers.includes(selectedTier) &&
+            c.clue &&
+            c.clue.trim(),
+        );
+        const solvedPlayable = playableInTier.filter((c) =>
+          solvedSet.has(c.portmanteau),
+        ).length;
+        const totalPlayable = playableInTier.length;
+        const pct =
+          totalPlayable > 0
+            ? Math.round((solvedPlayable / totalPlayable) * 100)
+            : 0;
+        document.getElementById("combos-progress-text").innerHTML =
+          `<strong>${solvedPlayable}</strong> of <strong>${totalPlayable}</strong> playable puzzles solved`;
+        document.getElementById("combos-progress-bar").style.width = pct + "%";
+
+        // --- Count display ---
+        const total = combosData.filter(
+          (c) =>
+            c.qualifying_tiers && c.qualifying_tiers.includes(selectedTier),
+        ).length;
+        const isFiltered =
+          combosSearch ||
+          currentFilter !== "all" ||
+          overlapFilter !== "all" ||
+          franchiseFilter !== "all";
+        document.getElementById("combos-count").textContent =
+          filtered.length.toLocaleString() +
+          (isFiltered ? " of " + total.toLocaleString() : "") +
+          " combos";
+
+        if (!filtered.length) {
+          list.innerHTML = '<div class="combos-empty">No matches found.</div>';
+          return;
+        }
+
+        const PAGE = 200;
+        list.innerHTML = filtered
+          .slice(0, PAGE)
+          .map((c, i) => {
+            const isPlayable = c.clue && c.clue.trim();
+            const isSolved = solvedSet.has(c.portmanteau);
+            const isFailed = failedSet.has(c.portmanteau);
+            const re = new RegExp("(" + esc(c.overlap) + ")", "i");
+            const highlighted = escHtml(c.portmanteau).replace(
+              re,
+              '<em style="color:var(--gold);font-style:normal;font-weight:700">$1</em>',
+            );
+            // Overlap type pill
+            const typePill =
+              c.overlap_type === "prefix"
+                ? `<span style="font-family:'DM Mono',monospace;font-size:.48rem;letter-spacing:.1em;color:var(--muted);border:1px solid var(--border);border-radius:2px;padding:.08rem .35rem;text-transform:uppercase">syllable</span>`
+                : "";
+            // Franchise pill
+            const franchisePill = c.franchise_pair
+              ? `<span class="franchise-pill">franchise</span>`
+              : "";
+
+            let sc, sl;
+            if (isSolved) {
+              sc = "solved";
+              sl = "Solved ✓";
+            } else if (isFailed) {
+              sc = "failed";
+              sl = "Gave up";
+            } else if (isPlayable) {
+              sc = "playable";
+              sl = "▶ Playable";
+            } else {
+              sc = "unseen";
+              sl = "○";
+            }
+
+            // Show "▶ Play" button only for playable+unseen rows
+            const playBtn =
+              isPlayable && !isSolved && !isFailed
+                ? `<button class="combo-play-btn" data-answer="${escHtml(c.portmanteau)}">▶ Play</button>`
+                : "";
+
+            return `<div class="combo-row${isPlayable ? " combo-row-playable" : ""}" style="animation-delay:${Math.min(i * 0.015, 0.3)}s">
+      <div>
+        <div class="combo-portmanteau">${highlighted}${typePill}${franchisePill}<span class="combo-overlap-badge">${escHtml(c.overlap)}</span></div>
+        <div class="combo-films"><span class="film-a">${escHtml(c.movie1.title)}</span><span style="color:var(--muted)"> (${c.movie1.year || "?"}) + </span><span class="film-b">${escHtml(c.movie2.title)}</span><span style="color:var(--muted)"> (${c.movie2.year || "?"})</span></div>
+      </div>
+      <div class="combo-row-actions">
+        <div class="combo-status ${sc}">${sl}</div>
+        ${playBtn}
+      </div>
+    </div>`;
+          })
+          .join("");
+
+        if (filtered.length > PAGE)
+          list.innerHTML += `<div class="combos-empty">Showing ${PAGE} of ${filtered.length.toLocaleString()} — narrow your search to see more.</div>`;
+
+        // Bind "▶ Play" buttons
+        list.querySelectorAll(".combo-play-btn").forEach((btn) => {
+          btn.addEventListener("click", () =>
+            playSpecificCombo(btn.dataset.answer),
+          );
+        });
+      }
+
+      function playSpecificCombo(portmanteau) {
+        const idx = PUZZLES.findIndex((p) => p.answer === portmanteau);
+        if (idx === -1) {
+          showToast("Puzzle not available — add a clue first.");
+          return;
+        }
+        state.mode = "random"; // treat as random mode so Next button shows
+        document.getElementById("mode-today").classList.remove("active-today");
+        document.getElementById("mode-random").classList.add("active");
+        document.getElementById("mode-date").textContent = "";
+        document.getElementById("today-badge").classList.remove("show");
+        document.getElementById("score-badge").style.display = "";
+        state.puzzleIndex = idx;
+        loadPuzzle();
+        switchTab("play");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      // ── Surprise Me ──
+      function surpriseMe() {
+        if (!combosLoaded) return;
+        const playable = combosData.filter(
+          (c) =>
+            c.clue &&
+            c.clue.trim() &&
+            c.qualifying_tiers &&
+            c.qualifying_tiers.includes(selectedTier) &&
+            !solvedSet.has(c.portmanteau) &&
+            !failedSet.has(c.portmanteau),
+        );
+        const pool =
+          playable.length > 0
+            ? playable
+            : combosData.filter(
+                (c) =>
+                  c.clue &&
+                  c.clue.trim() &&
+                  c.qualifying_tiers &&
+                  c.qualifying_tiers.includes(selectedTier),
+              );
+        if (!pool.length) {
+          showToast("No playable puzzles in this tier yet.");
+          return;
+        }
+        const pick = pool[Math.floor(Math.random() * pool.length)];
+        playSpecificCombo(pick.portmanteau);
+      }
+
+      // ── Event listeners ──
+      document.querySelectorAll(".tier-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          selectedTier = parseInt(btn.dataset.tier);
+          document
+            .querySelectorAll(".tier-btn")
+            .forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          renderCombos();
+        });
+      });
+      document.querySelectorAll(".filter-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          currentFilter = btn.dataset.filter;
+          document
+            .querySelectorAll(".filter-btn")
+            .forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          renderCombos();
+        });
+      });
+      document.querySelectorAll(".overlap-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          overlapFilter = btn.dataset.overlap;
+          document
+            .querySelectorAll(".overlap-btn")
+            .forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          renderCombos();
+        });
+      });
+      document.querySelectorAll(".sort-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          sortOrder = btn.dataset.sort;
+          document
+            .querySelectorAll(".sort-btn")
+            .forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          renderCombos();
+        });
+      });
+      document.querySelectorAll(".franchise-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          franchiseFilter = btn.dataset.franchise;
+          document
+            .querySelectorAll(".franchise-btn")
+            .forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          renderCombos();
+        });
+      });
+      document
+        .getElementById("combos-search")
+        .addEventListener("input", function () {
+          combosSearch = this.value.trim();
+          renderCombos();
+        });
+      document
+        .getElementById("combos-surprise-btn")
+        .addEventListener("click", surpriseMe);
+
+      // ═══════════════ STATS / UTILS ═══════════════
+      function updateStats() {
+        document.getElementById("stat-solved").textContent =
+          persist.stats.solved;
+        document.getElementById("stat-streak").textContent =
+          persist.stats.streak;
+        document.getElementById("stat-avg").textContent =
+          persist.stats.solved > 0
+            ? (persist.stats.totalGuesses / persist.stats.solved).toFixed(1)
+            : "—";
+      }
+
+      function setFeedback(msg, cls) {
+        const el = document.getElementById("feedback");
+        el.textContent = msg;
+        el.className = cls;
+      }
+      function esc(s) {
+        return String(s || "").replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      }
+      function escHtml(s) {
+        return String(s || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function launchConfetti() {
+        const canvas = document.getElementById("confetti-canvas");
+        const ctx = canvas.getContext("2d");
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+        const p = Array.from({ length: 90 }, () => ({
+          x: Math.random() * canvas.width,
+          y: -10,
+          vx: (Math.random() - 0.5) * 3,
+          vy: Math.random() * 3 + 2,
+          sz: Math.random() * 6 + 3,
+          c: ["#c9a84c", "#f0e8d0", "#4caf7a", "#c94c4c", "#8888cc"][
+            Math.floor(Math.random() * 5)
+          ],
+          r: Math.random() * 360,
+          rv: (Math.random() - 0.5) * 8,
+        }));
+        let f = 0;
+        (function draw() {
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          p.forEach((q) => {
+            q.x += q.vx;
+            q.y += q.vy;
+            q.r += q.rv;
+            ctx.save();
+            ctx.translate(q.x, q.y);
+            ctx.rotate((q.r * Math.PI) / 180);
+            ctx.fillStyle = q.c;
+            ctx.fillRect(-q.sz / 2, -q.sz / 2, q.sz, q.sz);
+            ctx.restore();
+          });
+          if (++f < 100) requestAnimationFrame(draw);
+          else ctx.clearRect(0, 0, canvas.width, canvas.height);
+        })();
+      }
+
+      // ═══════════════ BOOT ═══════════════
+      setupAC(1);
+      setupAC(2);
+      init();
+    </script>
+  </body>
+</html>
